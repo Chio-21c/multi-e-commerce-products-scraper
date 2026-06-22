@@ -1,0 +1,51 @@
+{
+  "date": "2026-06-22",
+  "totalProductsScraped": 1183,
+  "sites": {
+    "Jumia Kenya": {
+      "categories": {
+        "Electronics": {
+          "count": 150,
+          "productsInStock": 150,
+          "productsOutOfStock": 0,
+          "averagePrice": 10621.62
+        },
+        "Fashion": {
+          "count": 256,
+          "productsInStock": 256,
+          "productsOutOfStock": 0,
+          "averagePrice": 1400870.97265625
+        },
+        "Home Appliances": {
+          "count": 165,
+          "productsInStock": 165,
+          "productsOutOfStock": 0,
+          "averagePrice": 64031.33939393939
+        }
+      },
+      "totalProducts": 571,
+      "averagePrice": 649354.4360770578
+    },
+    "Kilimall Kenya": {
+      "categories": {
+        "Phones": {
+          "count": 252,
+          "productsInStock": 252,
+          "productsOutOfStock": 0,
+          "averagePrice": 2636.9841269841268
+        },
+        "Computers": {
+          "count": 360,
+          "productsInStock": 360,
+          "productsOutOfStock": 0,
+          "averagePrice": 4242.902777777777
+        }
+      },
+      "totalProducts": 612,
+      "averagePrice": 3581.642156862745
+    }
+  },
+  "totalInStock": 1183,
+  "totalOutOfStock": 0,
+  "averagePrice": 315277.5553677092
+}

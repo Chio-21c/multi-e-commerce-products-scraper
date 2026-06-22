@@ -1,0 +1,1 @@
+{"version":3,"file":"report-generator.d.ts","sourceRoot":"","sources":["../../src/reports/report-generator.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,OAAO,EAAE,WAAW,EAAE,YAAY,EAAE,MAAM,UAAU,CAAC;AAG9D,qBAAa,eAAe;IAC1B,mBAAmB,CAAC,QAAQ,EAAE,OAAO,EAAE,GAAG,WAAW;IA+ErD,oBAAoB,CAAC,OAAO,EAAE,GAAG,EAAE,GAAG,YAAY;IAiBlD,OAAO,CAAC,UAAU;IAOlB,mBAAmB,CAAC,MAAM,EAAE,WAAW,GAAG,MAAM;CA2BjD"}

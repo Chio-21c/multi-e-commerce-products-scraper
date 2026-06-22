@@ -1,0 +1,529 @@
+{"level":30,"time":1781878114769,"pid":20628,"hostname":"localhost","msg":"Starting Multi-Sites Scraper"}
+{"level":30,"time":1781878114771,"pid":20628,"hostname":"localhost","msg":"Configuration validated"}
+{"level":30,"time":1781878114771,"pid":20628,"hostname":"localhost","msg":"Google Sheets Enabled: true"}
+{"level":30,"time":1781878114771,"pid":20628,"hostname":"localhost","msg":"Google Sheets ID: 1zuzHqlAn7RNKnCleOJxYZjXwALpFhfPTkpkPZUsyJdU"}
+{"level":30,"time":1781878114771,"pid":20628,"hostname":"localhost","msg":"Google Sheets Client Email: heets-api-service@scraper-sheet-499821.iam.gserviceaccount.com"}
+{"level":30,"time":1781878114771,"pid":20628,"hostname":"localhost","msg":"Google Sheets Private Key present: true"}
+{"level":30,"time":1781878114776,"pid":20628,"hostname":"localhost","msg":"Testing Google Sheets connection..."}
+{"level":50,"time":1781878114802,"pid":20628,"hostname":"localhost","error":"error:1E08010C:DECODER routines::unsupported","stack":"Error: error:1E08010C:DECODER routines::unsupported\n    at Sign.sign (node:internal/crypto/sig:146:29)\n    at Object.sign (C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\node_modules\\jwa\\index.js:166:45)\n    at Object.jwsSign [as sign] (C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\node_modules\\jws\\lib\\sign-stream.js:32:24)\n    at GoogleToken._GoogleToken_requestToken (C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\node_modules\\gtoken\\build\\src\\index.js:235:27)\n    at GoogleToken._GoogleToken_getTokenAsyncInner (C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\node_modules\\gtoken\\build\\src\\index.js:180:97)\n    at GoogleToken._GoogleToken_getTokenAsync (C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\node_modules\\gtoken\\build\\src\\index.js:160:173)\n    at GoogleToken.getToken (C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\node_modules\\gtoken\\build\\src\\index.js:110:102)\n    at JWT.refreshTokenNoCache (C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\node_modules\\google-auth-library\\build\\src\\auth\\jwtclient.js:173:36)\n    at JWT.refreshToken (C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\node_modules\\google-auth-library\\build\\src\\auth\\oauth2client.js:187:24)\n    at JWT.getRequestMetadataAsync (C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\node_modules\\google-auth-library\\build\\src\\auth\\oauth2client.js:333:28)\n    at Axios.request (C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\node_modules\\axios\\dist\\node\\axios.cjs:5427:41)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async GoogleSpreadsheet.loadInfo (C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\node_modules\\google-spreadsheet\\dist\\index.cjs:1:27683)\n    at async GoogleSheetsService.initialize (C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\src\\services\\google-sheets.service.ts:42:9)\n    at async GoogleSheetsService.testConnection (C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\src\\services\\google-sheets.service.ts:205:7)\n    at async main (C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\src\\index.ts:39:26)","msg":"Failed to load Google Sheets document"}
+{"level":50,"time":1781878114802,"pid":20628,"hostname":"localhost","msg":"Google Sheets connection failed: Failed to connect: error:1E08010C:DECODER routines::unsupported"}
+{"level":40,"time":1781878114803,"pid":20628,"hostname":"localhost","msg":"Continuing with local exports only..."}
+{"level":30,"time":1781878116456,"pid":20628,"hostname":"localhost","msg":"Initialized scraper for jumia"}
+{"level":30,"time":1781878116696,"pid":20628,"hostname":"localhost","msg":"Initialized scraper for kilimall"}
+{"level":30,"time":1781878116696,"pid":20628,"hostname":"localhost","msg":"Scrapers initialized"}
+{"level":30,"time":1781878116696,"pid":20628,"hostname":"localhost","msg":"Processing site: Jumia Kenya"}
+{"level":30,"time":1781878116696,"pid":20628,"hostname":"localhost","msg":"Scraping Jumia Kenya - Electronics (Attempt 1/3)"}
+{"level":30,"time":1781878116696,"pid":20628,"hostname":"localhost","msg":"Navigating to Jumia Kenya - https://www.jumia.co.ke/electronics/"}
+{"level":20,"time":1781878121266,"pid":20628,"hostname":"localhost","msg":"Browser console: Failed to load resource: net::ERR_FAILED"}
+{"level":20,"time":1781878121266,"pid":20628,"hostname":"localhost","msg":"Browser console: Failed to load resource: net::ERR_FAILED"}
+{"level":20,"time":1781878121487,"pid":20628,"hostname":"localhost","msg":"Browser console: Failed to load resource: net::ERR_FAILED"}
+{"level":20,"time":1781878126498,"pid":20628,"hostname":"localhost","msg":"Browser console: An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing."}
+{"level":30,"time":1781878127918,"pid":20628,"hostname":"localhost","msg":"Received SIGINT. Shutting down gracefully..."}
+{"level":30,"time":1781878289451,"pid":8444,"hostname":"localhost","msg":"Starting Multi-Sites Scraper"}
+{"level":30,"time":1781878289452,"pid":8444,"hostname":"localhost","msg":"Configuration validated"}
+{"level":30,"time":1781878289452,"pid":8444,"hostname":"localhost","msg":"Google Sheets Enabled: true"}
+{"level":30,"time":1781878289452,"pid":8444,"hostname":"localhost","msg":"Google Sheets ID: 1zuzHqlAn7RNKnCleOJxYZjXwALpFhfPTkpkPZUsyJdU"}
+{"level":30,"time":1781878289453,"pid":8444,"hostname":"localhost","msg":"Google Sheets Client Email: heets-api-service@scraper-sheet-499821.iam.gserviceaccount.com"}
+{"level":30,"time":1781878289453,"pid":8444,"hostname":"localhost","msg":"Google Sheets Private Key present: true"}
+{"level":30,"time":1781878289458,"pid":8444,"hostname":"localhost","msg":"Testing Google Sheets connection..."}
+{"level":50,"time":1781878289483,"pid":8444,"hostname":"localhost","error":"error:1E08010C:DECODER routines::unsupported","stack":"Error: error:1E08010C:DECODER routines::unsupported\n    at Sign.sign (node:internal/crypto/sig:146:29)\n    at Object.sign (C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\node_modules\\jwa\\index.js:166:45)\n    at Object.jwsSign [as sign] (C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\node_modules\\jws\\lib\\sign-stream.js:32:24)\n    at GoogleToken._GoogleToken_requestToken (C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\node_modules\\gtoken\\build\\src\\index.js:235:27)\n    at GoogleToken._GoogleToken_getTokenAsyncInner (C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\node_modules\\gtoken\\build\\src\\index.js:180:97)\n    at GoogleToken._GoogleToken_getTokenAsync (C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\node_modules\\gtoken\\build\\src\\index.js:160:173)\n    at GoogleToken.getToken (C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\node_modules\\gtoken\\build\\src\\index.js:110:102)\n    at JWT.refreshTokenNoCache (C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\node_modules\\google-auth-library\\build\\src\\auth\\jwtclient.js:173:36)\n    at JWT.refreshToken (C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\node_modules\\google-auth-library\\build\\src\\auth\\oauth2client.js:187:24)\n    at JWT.getRequestMetadataAsync (C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\node_modules\\google-auth-library\\build\\src\\auth\\oauth2client.js:333:28)\n    at Axios.request (C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\node_modules\\axios\\dist\\node\\axios.cjs:5427:41)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async GoogleSpreadsheet.loadInfo (C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\node_modules\\google-spreadsheet\\dist\\index.cjs:1:27683)\n    at async GoogleSheetsService.initialize (C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\src\\services\\google-sheets.service.ts:42:9)\n    at async GoogleSheetsService.testConnection (C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\src\\services\\google-sheets.service.ts:205:7)\n    at async main (C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\src\\index.ts:39:26)","msg":"Failed to load Google Sheets document"}
+{"level":50,"time":1781878289483,"pid":8444,"hostname":"localhost","msg":"Google Sheets connection failed: Failed to connect: error:1E08010C:DECODER routines::unsupported"}
+{"level":40,"time":1781878289483,"pid":8444,"hostname":"localhost","msg":"Continuing with local exports only..."}
+{"level":30,"time":1781878289798,"pid":8444,"hostname":"localhost","msg":"Initialized scraper for jumia"}
+{"level":30,"time":1781878290041,"pid":8444,"hostname":"localhost","msg":"Initialized scraper for kilimall"}
+{"level":30,"time":1781878290041,"pid":8444,"hostname":"localhost","msg":"Scrapers initialized"}
+{"level":30,"time":1781878290041,"pid":8444,"hostname":"localhost","msg":"Processing site: Jumia Kenya"}
+{"level":30,"time":1781878290041,"pid":8444,"hostname":"localhost","msg":"Scraping Jumia Kenya - Electronics (Attempt 1/3)"}
+{"level":30,"time":1781878290041,"pid":8444,"hostname":"localhost","msg":"Navigating to Jumia Kenya - https://www.jumia.co.ke/electronics/"}
+{"level":20,"time":1781878291800,"pid":8444,"hostname":"localhost","msg":"Browser console: Failed to load resource: net::ERR_FAILED"}
+{"level":20,"time":1781878291801,"pid":8444,"hostname":"localhost","msg":"Browser console: Failed to load resource: net::ERR_FAILED"}
+{"level":20,"time":1781878292028,"pid":8444,"hostname":"localhost","msg":"Browser console: Failed to load resource: net::ERR_FAILED"}
+{"level":20,"time":1781878296606,"pid":8444,"hostname":"localhost","msg":"Browser console: An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing."}
+{"level":20,"time":1781878412321,"pid":8444,"hostname":"localhost","msg":"[DEBUG] Initial load for Electronics - Title: Electronic Store - Buy TV’s, Home Theaters and Cameras Online | Jumia Kenya, URL: https://www.jumia.co.ke/electronics/"}
+{"level":20,"time":1781878414521,"pid":8444,"hostname":"localhost","msg":"Screenshot saved: ./debug-output/screenshot-jumia-1781878412318.png"}
+{"level":20,"time":1781878414650,"pid":8444,"hostname":"localhost","msg":"HTML saved: ./debug-output/page-jumia-1781878412318.html"}
+{"level":20,"time":1781878414662,"pid":8444,"hostname":"localhost","msg":"Page text preview: Sell on Jumia Search Account Help Cart This website uses cookies This website uses cookies. For further information on how we use cookies you can read our Privacy and Cookie notice Accept cookies HomeElectronics Ad 5% NIVEA Derma Control Defend Anti-Perspirant Roll-on For Women, 72h – 50ml (Pack of 2) KSh 989 KSh 1,040 5% NIVEA MEN Derma Control Defend Anti-Perspirant Roll-on For Men, 72h – 50ml (Pack of 2) KSh 989 KSh 1,040 23% NIVEA Black & White Clear Anti-Perspirant Rollon For Women ..."}
+{"level":20,"time":1781878414677,"pid":8444,"hostname":"localhost","msg":"Product-like elements found: 174"}
+{"level":20,"time":1781878414688,"pid":8444,"hostname":"localhost","msg":"Product container elements: 0"}
+{"level":20,"time":1781878414710,"pid":8444,"hostname":"localhost","msg":"Found products with selector: article.prd, .product-card"}
+{"level":30,"time":1781878488302,"pid":8444,"hostname":"localhost","msg":"Scraped page 1 of Jumia Kenya - Electronics, found 174 products"}
+{"level":30,"time":1781878548413,"pid":8444,"hostname":"localhost","msg":"Successfully scraped 174 products from Jumia Kenya - Electronics"}
+{"level":30,"time":1781878548414,"pid":8444,"hostname":"localhost","msg":"Scraping Jumia Kenya - Fashion (Attempt 1/3)"}
+{"level":30,"time":1781878548414,"pid":8444,"hostname":"localhost","msg":"Navigating to Jumia Kenya - https://www.jumia.co.ke/category-fashion-by-jumia/"}
+{"level":20,"time":1781878550493,"pid":8444,"hostname":"localhost","msg":"Browser console: Failed to load resource: net::ERR_FAILED"}
+{"level":20,"time":1781878550493,"pid":8444,"hostname":"localhost","msg":"Browser console: Failed to load resource: net::ERR_FAILED"}
+{"level":20,"time":1781878550751,"pid":8444,"hostname":"localhost","msg":"Browser console: Failed to load resource: net::ERR_FAILED"}
+{"level":20,"time":1781878551374,"pid":8444,"hostname":"localhost","msg":"Clicked cookie button with selector: button:has-text(\"Accept\")"}
+{"level":20,"time":1781878552740,"pid":8444,"hostname":"localhost","msg":"[DEBUG] Initial load for Fashion - Title: Fashion - Shop Clothing & Accessories Online | Jumia Kenya, URL: https://www.jumia.co.ke/category-fashion-by-jumia/"}
+{"level":20,"time":1781878555868,"pid":8444,"hostname":"localhost","msg":"Screenshot saved: ./debug-output/screenshot-jumia-1781878552737.png"}
+{"level":20,"time":1781878556144,"pid":8444,"hostname":"localhost","msg":"HTML saved: ./debug-output/page-jumia-1781878552737.html"}
+{"level":20,"time":1781878556177,"pid":8444,"hostname":"localhost","msg":"Page text preview: Sell on Jumia Search Account Help Cart HomeFashion Ad 28% NIVEA MEN Cool Kick Shower Gel For Men - 500ml (Pack Of 2). KSh 1,499 KSh 2,080 23% NIVEA Creme Soft Shower Cream For Women - 500ml. KSh 733 KSh 955 8% NIVEA CRÈME SOFT Shower Gel for Women- 250ml (Pack of 2). KSh 1,099 KSh 1,200 Discover more Fashion Mens Fashion Women Fashion Shoes Handbags Men's Accessories Women's Accessories Kids Fashion Jewelry Heels Women Watches Jumia Anniversary | Top Deals Fashionable Ladies Sho..."}
+{"level":20,"time":1781878556191,"pid":8444,"hostname":"localhost","msg":"Product-like elements found: 270"}
+{"level":20,"time":1781878556202,"pid":8444,"hostname":"localhost","msg":"Product container elements: 0"}
+{"level":20,"time":1781878556218,"pid":8444,"hostname":"localhost","msg":"Found products with selector: article.prd, .product-card"}
+{"level":20,"time":1781878556342,"pid":8444,"hostname":"localhost","msg":"Browser console: An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing."}
+{"level":20,"time":1781878570751,"pid":8444,"hostname":"localhost","msg":"Browser console: Failed to load resource: the server responded with a status of 504 ()"}
+{"level":30,"time":1781878672555,"pid":8444,"hostname":"localhost","msg":"Scraped page 1 of Jumia Kenya - Fashion, found 270 products"}
+{"level":30,"time":1781878672627,"pid":8444,"hostname":"localhost","msg":"Successfully scraped 270 products from Jumia Kenya - Fashion"}
+{"level":30,"time":1781878672628,"pid":8444,"hostname":"localhost","msg":"Scraping Jumia Kenya - Home Appliances (Attempt 1/3)"}
+{"level":30,"time":1781878672628,"pid":8444,"hostname":"localhost","msg":"Navigating to Jumia Kenya - https://www.jumia.co.ke/home-office-appliances/"}
+{"level":20,"time":1781878678752,"pid":8444,"hostname":"localhost","msg":"Browser console: Failed to load resource: net::ERR_FAILED"}
+{"level":20,"time":1781878678752,"pid":8444,"hostname":"localhost","msg":"Browser console: Failed to load resource: net::ERR_FAILED"}
+{"level":20,"time":1781878679027,"pid":8444,"hostname":"localhost","msg":"Browser console: Failed to load resource: net::ERR_FAILED"}
+{"level":20,"time":1781878679656,"pid":8444,"hostname":"localhost","msg":"[DEBUG] Initial load for Home Appliances - Title: Shop Home and Office Appliances Online - Jumia Kenya, URL: https://www.jumia.co.ke/home-office-appliances/"}
+{"level":20,"time":1781878681847,"pid":8444,"hostname":"localhost","msg":"Screenshot saved: ./debug-output/screenshot-jumia-1781878679652.png"}
+{"level":20,"time":1781878682155,"pid":8444,"hostname":"localhost","msg":"HTML saved: ./debug-output/page-jumia-1781878679652.html"}
+{"level":20,"time":1781878682237,"pid":8444,"hostname":"localhost","msg":"Browser console: [GPT] Slot.setCollapseEmptyDiv is deprecated, use Slot.setConfig({collapseDiv: ...}) instead.\nhttps://goo.gle/gpt-message#171"}
+{"level":20,"time":1781878682238,"pid":8444,"hostname":"localhost","msg":"Browser console: [GPT] PubAdsService.enableSingleRequest is deprecated, use googletag.setConfig({singleRequest: ...}) instead.\nhttps://goo.gle/gpt-message#170"}
+{"level":20,"time":1781878682533,"pid":8444,"hostname":"localhost","msg":"Page text preview: Sell on Jumia Search Account Help Cart HomeHome & OfficeAppliances Jumia Anniversary | Top Appliances Deals AILYONS GS017 Gas Cooker Double Burner Stainless Steel Table Top (1YR WRTY) KSh 1,799 25% Rashnik RN-999 2 In 1 Blender & Grinder –1.5L – 350W - Black(6 Months WRTY) KSh 1,440 16% Ramtons RM/458 - Digital Glass Microwave (1YR WRTY) KSh 7,700 37% VON VART-19DHS Double Door Fridge 136L - Silver (1YR WRTY) KSh 24,299 45% Hisense RC-56WS4SA Side By Side Fridge 441L - Silver KSh 70,499 40% Ramt..."}
+{"level":20,"time":1781878682664,"pid":8444,"hostname":"localhost","msg":"Product-like elements found: 196"}
+{"level":20,"time":1781878682975,"pid":8444,"hostname":"localhost","msg":"Product container elements: 0"}
+{"level":20,"time":1781878683480,"pid":8444,"hostname":"localhost","msg":"Browser console: An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing."}
+{"level":20,"time":1781878683505,"pid":8444,"hostname":"localhost","msg":"Browser console: Failed to load resource: the server responded with a status of 403 ()"}
+{"level":20,"time":1781878683601,"pid":8444,"hostname":"localhost","msg":"Found products with selector: article.prd, .product-card"}
+{"level":20,"time":1781878683602,"pid":8444,"hostname":"localhost","msg":"Browser console: Failed to load resource: the server responded with a status of 403 ()"}
+{"level":20,"time":1781878683602,"pid":8444,"hostname":"localhost","msg":"Browser console: Failed to load resource: the server responded with a status of 403 ()"}
+{"level":20,"time":1781878684279,"pid":8444,"hostname":"localhost","msg":"Browser console: Failed to load resource: the server responded with a status of 403 ()"}
+{"level":20,"time":1781878684829,"pid":8444,"hostname":"localhost","msg":"Browser console: An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing."}
+{"level":20,"time":1781878685380,"pid":8444,"hostname":"localhost","msg":"Browser console: Failed to load resource: the server responded with a status of 403 ()"}
+{"level":20,"time":1781878685661,"pid":8444,"hostname":"localhost","msg":"Browser console: Failed to load resource: the server responded with a status of 403 ()"}
+{"level":20,"time":1781878685791,"pid":8444,"hostname":"localhost","msg":"Browser console: Failed to load resource: net::ERR_FAILED"}
+{"level":20,"time":1781878686118,"pid":8444,"hostname":"localhost","msg":"Browser console: Failed to load resource: the server responded with a status of 403 ()"}
+{"level":20,"time":1781878686118,"pid":8444,"hostname":"localhost","msg":"Browser console: Failed to load resource: the server responded with a status of 403 ()"}
+{"level":20,"time":1781878686522,"pid":8444,"hostname":"localhost","msg":"Browser console: Failed to load resource: the server responded with a status of 403 ()"}
+{"level":30,"time":1781878762329,"pid":8444,"hostname":"localhost","msg":"Scraped page 1 of Jumia Kenya - Home Appliances, found 196 products"}
+{"level":30,"time":1781878762375,"pid":8444,"hostname":"localhost","msg":"Successfully scraped 196 products from Jumia Kenya - Home Appliances"}
+{"level":30,"time":1781878762376,"pid":8444,"hostname":"localhost","msg":"[Jumia Kenya - Electronics] Found 152 unique products"}
+{"level":30,"time":1781878762382,"pid":8444,"hostname":"localhost","msg":"Exported 152 products to JSON: C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\output\\json\\jumia_kenya-electronics-2026-06-19T14-19-22-376Z.json"}
+{"level":30,"time":1781878762389,"pid":8444,"hostname":"localhost","msg":"Exported 152 products to CSV: C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\output\\csv\\jumia_kenya-electronics-2026-06-19T14-19-22-383Z.csv"}
+{"level":30,"time":1781878762389,"pid":8444,"hostname":"localhost","msg":"Skipping Google Sheets upload for Jumia Kenya - Electronics (disabled)"}
+{"level":30,"time":1781878762390,"pid":8444,"hostname":"localhost","msg":"[Jumia Kenya - Fashion] Found 259 unique products"}
+{"level":30,"time":1781878762394,"pid":8444,"hostname":"localhost","msg":"Exported 259 products to JSON: C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\output\\json\\jumia_kenya-fashion-2026-06-19T14-19-22-390Z.json"}
+{"level":30,"time":1781878762397,"pid":8444,"hostname":"localhost","msg":"Exported 259 products to CSV: C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\output\\csv\\jumia_kenya-fashion-2026-06-19T14-19-22-394Z.csv"}
+{"level":30,"time":1781878762397,"pid":8444,"hostname":"localhost","msg":"Skipping Google Sheets upload for Jumia Kenya - Fashion (disabled)"}
+{"level":30,"time":1781878762397,"pid":8444,"hostname":"localhost","msg":"[Jumia Kenya - Home Appliances] Found 168 unique products"}
+{"level":30,"time":1781878762401,"pid":8444,"hostname":"localhost","msg":"Exported 168 products to JSON: C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\output\\json\\jumia_kenya-home_appliances-2026-06-19T14-19-22-397Z.json"}
+{"level":30,"time":1781878762405,"pid":8444,"hostname":"localhost","msg":"Exported 168 products to CSV: C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\output\\csv\\jumia_kenya-home_appliances-2026-06-19T14-19-22-401Z.csv"}
+{"level":30,"time":1781878762405,"pid":8444,"hostname":"localhost","msg":"Skipping Google Sheets upload for Jumia Kenya - Home Appliances (disabled)"}
+{"level":30,"time":1781878762405,"pid":8444,"hostname":"localhost","msg":"Processing site: Kilimall Kenya"}
+{"level":30,"time":1781878762405,"pid":8444,"hostname":"localhost","msg":"Scraping Kilimall Kenya - Phones (Attempt 1/3)"}
+{"level":30,"time":1781878762405,"pid":8444,"hostname":"localhost","msg":"Navigating to Kilimall Kenya - https://www.kilimall.co.ke/category/phones"}
+{"level":20,"time":1781878763275,"pid":8444,"hostname":"localhost","msg":"Browser console: Failed to load resource: the server responded with a status of 500 ()"}
+{"level":20,"time":1781878763283,"pid":8444,"hostname":"localhost","msg":"Browser console: Error parsing a meta element's content: ';' is not a valid key-value pair separator. Please use ',' instead."}
+{"level":20,"time":1781878766528,"pid":8444,"hostname":"localhost","msg":"[DEBUG] Initial load for Phones - Title: Kilimall - Affordable Online Shopping in Kenya, URL: https://www.kilimall.co.ke/category/phones"}
+{"level":20,"time":1781878766718,"pid":8444,"hostname":"localhost","msg":"Screenshot saved: ./debug-output/screenshot-kilimall-1781878766526.png"}
+{"level":20,"time":1781878766732,"pid":8444,"hostname":"localhost","msg":"HTML saved: ./debug-output/page-kilimall-1781878766526.html"}
+{"level":20,"time":1781878766737,"pid":8444,"hostname":"localhost","msg":"Page text preview: Seller Center Download App Download our Cool FREE APP! Enjoy App-EXCLUSIVE Deals Help Center Cart My Account No search keyword You May Also Like SHOW MORE Shopping Guide How do I pay on Kilimall? Flash Sale How to apply aftersale/ Refund how long does my order arrive?(Redirection) How to shop on Kilimall Forgot Password? Customer Help Center Dispute resolution policy Privacy Policy Terms and Conditions Account Settings After Sale Policy Delivery and Shipping FAQ Center Business Want to be a..."}
+{"level":20,"time":1781878766740,"pid":8444,"hostname":"localhost","msg":"Product-like elements found: 0"}
+{"level":20,"time":1781878767814,"pid":8444,"hostname":"localhost","msg":"Browser console: connect_error:  Error: unauthorized!\n    at Tl.onpacket (https://img.kilimall.com/c/h5/_nuxt/2026060303/CKIiA9wl.js:3:19342)\n    at t.emit (https://img.kilimall.com/c/h5/_nuxt/2026060303/CKIiA9wl.js:2:58920)\n    at Ll.emitReserved (https://img.kilimall.com/c/h5/_nuxt/2026060303/CKIiA9wl.js:3:16511)\n    at Ll.ondecoded (https://img.kilimall.com/c/h5/_nuxt/2026060303/CKIiA9wl.js:3:24842)\n    at t.emit (https://img.kilimall.com/c/h5/_nuxt/2026060303/CKIiA9wl.js:2:58920)\n    at c.add (https://img.kilimall.com/c/h5/_nuxt/2026060303/CKIiA9wl.js:3:14223)\n    at Ll.ondata (https://img.kilimall.com/c/h5/_nuxt/2026060303/CKIiA9wl.js:3:24817)\n    at t.emit (https://img.kilimall.com/c/h5/_nuxt/2026060303/CKIiA9wl.js:2:58920)\n    at Re.onPacket (https://img.kilimall.com/c/h5/_nuxt/2026060303/CKIiA9wl.js:3:8003)\n    at t.emit (https://img.kilimall.com/c/h5/_nuxt/2026060303/CKIiA9wl.js:2:58920)"}
+{"level":20,"time":1781878767824,"pid":8444,"hostname":"localhost","msg":"Browser console: 🚀 ~ socket.io.on ~ e: io server disconnect disconnect"}
+{"level":20,"time":1781878767824,"pid":8444,"hostname":"localhost","msg":"Browser console: Socket reconnect error: Not accessToken!"}
+{"level":20,"time":1781878767826,"pid":8444,"hostname":"localhost","msg":"Browser console: Route: /category/phones -> /category/phones"}
+{"level":20,"time":1781878767872,"pid":8444,"hostname":"localhost","msg":"Browser console: Hydration completed but contains mismatches."}
+{"level":20,"time":1781878768302,"pid":8444,"hostname":"localhost","msg":"Browser console: An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing."}
+{"level":20,"time":1781878768563,"pid":8444,"hostname":"localhost","msg":"Browser console: An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing."}
+{"level":20,"time":1781878768574,"pid":8444,"hostname":"localhost","msg":"Browser console: Loading the script 'https://www.gstatic.com/_/mss/boq-identity/_/js/k=boq-identity.IdpIFrameHttp.en_US.ZhD9mVJ_MG8.2018.O/am=BCAADQ/d=1/rs=AOaEmlF5DyBjGxgJ_qKnGPzPXZKFDj6rBg/m=base' violates the following Content Security Policy directive: \"script-src 'unsafe-inline' 'unsafe-eval' blob: data:\". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken."}
+{"level":20,"time":1781878768609,"pid":8444,"hostname":"localhost","msg":"Found products with selector: .product-item, .goods-item"}
+{"level":20,"time":1781878768743,"pid":8444,"hostname":"localhost","msg":"Browser console: Failed to load resource: the server responded with a status of 400 ()"}
+{"level":20,"time":1781878768887,"pid":8444,"hostname":"localhost","msg":"Browser console: Your client application uses libraries for user authentication or authorization that are deprecated. See the [Migration Guide](https://developers.google.com/identity/gsi/web/guides/gis-migration) for more information."}
+{"level":20,"time":1781878769404,"pid":8444,"hostname":"localhost","msg":"Browser console: Registered events at scope:  ServiceWorkerRegistration"}
+{"level":30,"time":1781878795530,"pid":8444,"hostname":"localhost","msg":"Scraped page 1 of Kilimall Kenya - Phones, found 24 products"}
+{"level":30,"time":1781878795590,"pid":8444,"hostname":"localhost","msg":"Successfully scraped 24 products from Kilimall Kenya - Phones"}
+{"level":30,"time":1781878795590,"pid":8444,"hostname":"localhost","msg":"Scraping Kilimall Kenya - Computers (Attempt 1/3)"}
+{"level":30,"time":1781878795590,"pid":8444,"hostname":"localhost","msg":"Navigating to Kilimall Kenya - https://www.kilimall.co.ke/category/computers"}
+{"level":20,"time":1781878796161,"pid":8444,"hostname":"localhost","msg":"Browser console: Failed to load resource: the server responded with a status of 500 ()"}
+{"level":20,"time":1781878796171,"pid":8444,"hostname":"localhost","msg":"Browser console: Error parsing a meta element's content: ';' is not a valid key-value pair separator. Please use ',' instead."}
+{"level":20,"time":1781878797789,"pid":8444,"hostname":"localhost","msg":"[DEBUG] Initial load for Computers - Title: Kilimall - Affordable Online Shopping in Kenya, URL: https://www.kilimall.co.ke/category/computers"}
+{"level":20,"time":1781878797990,"pid":8444,"hostname":"localhost","msg":"Screenshot saved: ./debug-output/screenshot-kilimall-1781878797720.png"}
+{"level":20,"time":1781878798006,"pid":8444,"hostname":"localhost","msg":"HTML saved: ./debug-output/page-kilimall-1781878797720.html"}
+{"level":20,"time":1781878798012,"pid":8444,"hostname":"localhost","msg":"Page text preview: Seller Center Download App Download our Cool FREE APP! Enjoy App-EXCLUSIVE Deals Help Center Cart My Account No search keyword You May Also Like SHOW MORE Shopping Guide How do I pay on Kilimall? Flash Sale How to apply aftersale/ Refund how long does my order arrive?(Redirection) How to shop on Kilimall Forgot Password? Customer Help Center Dispute resolution policy Privacy Policy Terms and Conditions Account Settings After Sale Policy Delivery and Shipping FAQ Center Business Want to be a..."}
+{"level":20,"time":1781878798015,"pid":8444,"hostname":"localhost","msg":"Product-like elements found: 0"}
+{"level":20,"time":1781878798527,"pid":8444,"hostname":"localhost","msg":"Browser console: -- connectStatus success --"}
+{"level":20,"time":1781878798714,"pid":8444,"hostname":"localhost","msg":"Browser console: Route: /category/computers -> /category/computers"}
+{"level":20,"time":1781878798739,"pid":8444,"hostname":"localhost","msg":"Browser console: Hydration completed but contains mismatches."}
+{"level":20,"time":1781878799131,"pid":8444,"hostname":"localhost","msg":"Browser console: An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing."}
+{"level":20,"time":1781878799338,"pid":8444,"hostname":"localhost","msg":"Browser console: An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing."}
+{"level":20,"time":1781878799338,"pid":8444,"hostname":"localhost","msg":"Browser console: Loading the script 'https://www.gstatic.com/_/mss/boq-identity/_/js/k=boq-identity.IdpIFrameHttp.en_US.ZhD9mVJ_MG8.2018.O/am=BCAADQ/d=1/rs=AOaEmlF5DyBjGxgJ_qKnGPzPXZKFDj6rBg/m=base' violates the following Content Security Policy directive: \"script-src 'unsafe-inline' 'unsafe-eval' blob: data:\". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken."}
+{"level":20,"time":1781878799368,"pid":8444,"hostname":"localhost","msg":"Found products with selector: .product-item, .goods-item"}
+{"level":20,"time":1781878799410,"pid":8444,"hostname":"localhost","msg":"Browser console: Your client application uses libraries for user authentication or authorization that are deprecated. See the [Migration Guide](https://developers.google.com/identity/gsi/web/guides/gis-migration) for more information."}
+{"level":20,"time":1781878799490,"pid":8444,"hostname":"localhost","msg":"Browser console: Failed to load resource: the server responded with a status of 400 ()"}
+{"level":20,"time":1781878799771,"pid":8444,"hostname":"localhost","msg":"Browser console: Registered events at scope:  ServiceWorkerRegistration"}
+{"level":30,"time":1781878827690,"pid":8444,"hostname":"localhost","msg":"Scraped page 1 of Kilimall Kenya - Computers, found 24 products"}
+{"level":30,"time":1781878827713,"pid":8444,"hostname":"localhost","msg":"Successfully scraped 24 products from Kilimall Kenya - Computers"}
+{"level":30,"time":1781878827714,"pid":8444,"hostname":"localhost","msg":"[Kilimall Kenya - Phones] Found 24 unique products"}
+{"level":30,"time":1781878827716,"pid":8444,"hostname":"localhost","msg":"Exported 24 products to JSON: C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\output\\json\\kilimall_kenya-phones-2026-06-19T14-20-27-714Z.json"}
+{"level":30,"time":1781878827718,"pid":8444,"hostname":"localhost","msg":"Exported 24 products to CSV: C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\output\\csv\\kilimall_kenya-phones-2026-06-19T14-20-27-716Z.csv"}
+{"level":30,"time":1781878827718,"pid":8444,"hostname":"localhost","msg":"Skipping Google Sheets upload for Kilimall Kenya - Phones (disabled)"}
+{"level":30,"time":1781878827718,"pid":8444,"hostname":"localhost","msg":"[Kilimall Kenya - Computers] Found 24 unique products"}
+{"level":30,"time":1781878827720,"pid":8444,"hostname":"localhost","msg":"Exported 24 products to JSON: C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\output\\json\\kilimall_kenya-computers-2026-06-19T14-20-27-718Z.json"}
+{"level":30,"time":1781878827722,"pid":8444,"hostname":"localhost","msg":"Exported 24 products to CSV: C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\output\\csv\\kilimall_kenya-computers-2026-06-19T14-20-27-720Z.csv"}
+{"level":30,"time":1781878827722,"pid":8444,"hostname":"localhost","msg":"Skipping Google Sheets upload for Kilimall Kenya - Computers (disabled)"}
+{"level":30,"time":1781878827869,"pid":8444,"hostname":"localhost","msg":"Closed scraper for jumia"}
+{"level":30,"time":1781878828002,"pid":8444,"hostname":"localhost","msg":"Closed scraper for kilimall"}
+{"level":30,"time":1781878828002,"pid":8444,"hostname":"localhost","msg":"Generating reports for 627 products..."}
+{"level":30,"time":1781878828006,"pid":8444,"hostname":"localhost","msg":"Daily report saved: C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\output\\reports\\report-2026-06-19.json"}
+{"level":30,"time":1781878828013,"pid":8444,"hostname":"localhost","msg":"Combined report saved: C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\output\\json\\combined-report-2026-06-19T14-20-28-006Z.json"}
+{"level":30,"time":1781878828013,"pid":8444,"hostname":"localhost","msg":"Report Summary:"}
+{"level":30,"time":1781878828013,"pid":8444,"hostname":"localhost","msg":"  Total Products: 627"}
+{"level":30,"time":1781878828013,"pid":8444,"hostname":"localhost","msg":"  In Stock: 627"}
+{"level":30,"time":1781878828013,"pid":8444,"hostname":"localhost","msg":"  Out of Stock: 0"}
+{"level":30,"time":1781878828013,"pid":8444,"hostname":"localhost","msg":"  Average Price: $588070.74"}
+{"level":30,"time":1781878828013,"pid":8444,"hostname":"localhost","msg":"  Jumia Kenya: 579 products, Avg Price: $636767.12"}
+{"level":30,"time":1781878828013,"pid":8444,"hostname":"localhost","msg":"    Electronics: 152 products, In Stock: 152"}
+{"level":30,"time":1781878828013,"pid":8444,"hostname":"localhost","msg":"    Fashion: 259 products, In Stock: 259"}
+{"level":30,"time":1781878828013,"pid":8444,"hostname":"localhost","msg":"    Home Appliances: 168 products, In Stock: 168"}
+{"level":30,"time":1781878828013,"pid":8444,"hostname":"localhost","msg":"  Kilimall Kenya: 48 products, Avg Price: $670.67"}
+{"level":30,"time":1781878828013,"pid":8444,"hostname":"localhost","msg":"    Phones: 24 products, In Stock: 24"}
+{"level":30,"time":1781878828013,"pid":8444,"hostname":"localhost","msg":"    Computers: 24 products, In Stock: 24"}
+{"level":30,"time":1781878828013,"pid":8444,"hostname":"localhost","msg":"Scraping completed in 538.56 seconds"}
+{"level":30,"time":1781879250376,"pid":18932,"hostname":"localhost","msg":"Starting Multi-Sites Scraper"}
+{"level":30,"time":1781879250378,"pid":18932,"hostname":"localhost","msg":"Configuration validated"}
+{"level":30,"time":1781879250378,"pid":18932,"hostname":"localhost","msg":"Google Sheets Enabled: true"}
+{"level":30,"time":1781879250378,"pid":18932,"hostname":"localhost","msg":"Google Sheets ID: 1zuzHqlAn7RNKnCleOJxYZjXwALpFhfPTkpkPZUsyJdU"}
+{"level":30,"time":1781879250378,"pid":18932,"hostname":"localhost","msg":"Google Sheets Client Email: heets-api-service@scraper-sheet-499821.iam.gserviceaccount.com"}
+{"level":30,"time":1781879250378,"pid":18932,"hostname":"localhost","msg":"Google Sheets Private Key present: true"}
+{"level":30,"time":1781879250381,"pid":18932,"hostname":"localhost","msg":"[Google Sheets] Service created. Enabled: true"}
+{"level":30,"time":1781879250381,"pid":18932,"hostname":"localhost","msg":"[Google Sheets] Loading credentials from: C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\service-account.json"}
+{"level":30,"time":1781879250382,"pid":18932,"hostname":"localhost","msg":"[Google Sheets] Successfully loaded credentials from service-account.json"}
+{"level":30,"time":1781879250384,"pid":18932,"hostname":"localhost","msg":"[Google Sheets] Service instance created successfully"}
+{"level":30,"time":1781879250387,"pid":18932,"hostname":"localhost","msg":"Testing Google Sheets connection..."}
+{"level":30,"time":1781879250387,"pid":18932,"hostname":"localhost","msg":"[Google Sheets] Running connection test..."}
+{"level":30,"time":1781879250387,"pid":18932,"hostname":"localhost","msg":"[Google Sheets] Loading document info..."}
+{"level":30,"time":1781879251909,"pid":18932,"hostname":"localhost","msg":"[Google Sheets] Successfully connected to spreadsheet: \"Scraper Data\""}
+{"level":30,"time":1781879251910,"pid":18932,"hostname":"localhost","msg":"[Google Sheets] Found 1 sheets in document"}
+{"level":20,"time":1781879251910,"pid":18932,"hostname":"localhost","msg":"[Google Sheets] Existing sheets: \"Sheet1\""}
+{"level":30,"time":1781879251910,"pid":18932,"hostname":"localhost","msg":"Google Sheets connection successful: Connected to \"Scraper Data\" with 1 sheets"}
+{"level":30,"time":1781879252282,"pid":18932,"hostname":"localhost","msg":"Initialized scraper for jumia"}
+{"level":30,"time":1781879252545,"pid":18932,"hostname":"localhost","msg":"Initialized scraper for kilimall"}
+{"level":30,"time":1781879252545,"pid":18932,"hostname":"localhost","msg":"Scrapers initialized"}
+{"level":30,"time":1781879252545,"pid":18932,"hostname":"localhost","msg":"Processing site: Jumia Kenya"}
+{"level":30,"time":1781879252546,"pid":18932,"hostname":"localhost","msg":"Scraping Jumia Kenya - Electronics (Attempt 1/3)"}
+{"level":30,"time":1781879252546,"pid":18932,"hostname":"localhost","msg":"Navigating to Jumia Kenya - https://www.jumia.co.ke/electronics/"}
+{"level":20,"time":1781879257579,"pid":18932,"hostname":"localhost","msg":"Browser console: Failed to load resource: net::ERR_FAILED"}
+{"level":20,"time":1781879257579,"pid":18932,"hostname":"localhost","msg":"Browser console: Failed to load resource: net::ERR_FAILED"}
+{"level":20,"time":1781879257796,"pid":18932,"hostname":"localhost","msg":"Browser console: Failed to load resource: net::ERR_FAILED"}
+{"level":20,"time":1781879261742,"pid":18932,"hostname":"localhost","msg":"Browser console: An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing."}
+{"level":20,"time":1781879378404,"pid":18932,"hostname":"localhost","msg":"[DEBUG] Initial load for Electronics - Title: Electronic Store - Buy TV’s, Home Theaters and Cameras Online | Jumia Kenya, URL: https://www.jumia.co.ke/electronics/"}
+{"level":20,"time":1781879380375,"pid":18932,"hostname":"localhost","msg":"Screenshot saved: ./debug-output/screenshot-jumia-1781879378401.png"}
+{"level":20,"time":1781879380490,"pid":18932,"hostname":"localhost","msg":"HTML saved: ./debug-output/page-jumia-1781879378401.html"}
+{"level":20,"time":1781879380501,"pid":18932,"hostname":"localhost","msg":"Page text preview: Sell on Jumia Search Account Help Cart This website uses cookies This website uses cookies. For further information on how we use cookies you can read our Privacy and Cookie notice Accept cookies HomeElectronics Ad 5% NIVEA Derma Control Defend Anti-Perspirant Roll-on For Women, 72h – 50ml (Pack of 2) KSh 989 KSh 1,040 5% NIVEA MEN Derma Control Defend Anti-Perspirant Roll-on For Men, 72h – 50ml (Pack of 2) KSh 989 KSh 1,040 23% NIVEA Black & White Clear Anti-Perspirant Rollon For Women ..."}
+{"level":20,"time":1781879380516,"pid":18932,"hostname":"localhost","msg":"Product-like elements found: 174"}
+{"level":20,"time":1781879380527,"pid":18932,"hostname":"localhost","msg":"Product container elements: 0"}
+{"level":20,"time":1781879380549,"pid":18932,"hostname":"localhost","msg":"Found products with selector: article.prd, .product-card"}
+{"level":30,"time":1781879455899,"pid":18932,"hostname":"localhost","msg":"Scraped page 1 of Jumia Kenya - Electronics, found 174 products"}
+{"level":30,"time":1781879516009,"pid":18932,"hostname":"localhost","msg":"Successfully scraped 174 products from Jumia Kenya - Electronics"}
+{"level":30,"time":1781879516009,"pid":18932,"hostname":"localhost","msg":"Scraping Jumia Kenya - Fashion (Attempt 1/3)"}
+{"level":30,"time":1781879516010,"pid":18932,"hostname":"localhost","msg":"Navigating to Jumia Kenya - https://www.jumia.co.ke/category-fashion-by-jumia/"}
+{"level":20,"time":1781879518062,"pid":18932,"hostname":"localhost","msg":"Browser console: Failed to load resource: net::ERR_FAILED"}
+{"level":20,"time":1781879518064,"pid":18932,"hostname":"localhost","msg":"Browser console: Failed to load resource: net::ERR_FAILED"}
+{"level":20,"time":1781879518337,"pid":18932,"hostname":"localhost","msg":"Browser console: Failed to load resource: net::ERR_FAILED"}
+{"level":20,"time":1781879518901,"pid":18932,"hostname":"localhost","msg":"Clicked cookie button with selector: button:has-text(\"Accept\")"}
+{"level":20,"time":1781879520012,"pid":18932,"hostname":"localhost","msg":"[DEBUG] Initial load for Fashion - Title: Fashion - Shop Clothing & Accessories Online | Jumia Kenya, URL: https://www.jumia.co.ke/category-fashion-by-jumia/"}
+{"level":20,"time":1781879522974,"pid":18932,"hostname":"localhost","msg":"Screenshot saved: ./debug-output/screenshot-jumia-1781879520008.png"}
+{"level":20,"time":1781879523091,"pid":18932,"hostname":"localhost","msg":"HTML saved: ./debug-output/page-jumia-1781879520008.html"}
+{"level":20,"time":1781879523108,"pid":18932,"hostname":"localhost","msg":"Page text preview: Sell on Jumia Search Account Help Cart HomeFashion Ad 5% NIVEA Derma Control Defend Anti-Perspirant Roll-on For Women, 72h – 50ml (Pack of 2) KSh 989 KSh 1,040 5% NIVEA MEN Derma Control Defend Anti-Perspirant Roll-on For Men, 72h – 50ml (Pack of 2) KSh 989 KSh 1,040 23% NIVEA Black & White Clear Anti-Perspirant Rollon For Women 72h - 50ml (Pack Of 2). KSh 799 KSh 1,040 Discover more Fashion Mens Fashion Women Fashion Shoes Handbags Men's Accessories Women's Accessories Kids Fashion..."}
+{"level":20,"time":1781879523124,"pid":18932,"hostname":"localhost","msg":"Product-like elements found: 271"}
+{"level":20,"time":1781879523134,"pid":18932,"hostname":"localhost","msg":"Product container elements: 0"}
+{"level":20,"time":1781879523151,"pid":18932,"hostname":"localhost","msg":"Found products with selector: article.prd, .product-card"}
+{"level":20,"time":1781879523763,"pid":18932,"hostname":"localhost","msg":"Browser console: An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing."}
+{"level":30,"time":1781879641152,"pid":18932,"hostname":"localhost","msg":"Scraped page 1 of Jumia Kenya - Fashion, found 271 products"}
+{"level":30,"time":1781879641220,"pid":18932,"hostname":"localhost","msg":"Successfully scraped 271 products from Jumia Kenya - Fashion"}
+{"level":30,"time":1781879641221,"pid":18932,"hostname":"localhost","msg":"Scraping Jumia Kenya - Home Appliances (Attempt 1/3)"}
+{"level":30,"time":1781879641221,"pid":18932,"hostname":"localhost","msg":"Navigating to Jumia Kenya - https://www.jumia.co.ke/home-office-appliances/"}
+{"level":20,"time":1781879643401,"pid":18932,"hostname":"localhost","msg":"Browser console: Failed to load resource: net::ERR_FAILED"}
+{"level":20,"time":1781879643401,"pid":18932,"hostname":"localhost","msg":"Browser console: Failed to load resource: net::ERR_FAILED"}
+{"level":20,"time":1781879643673,"pid":18932,"hostname":"localhost","msg":"Browser console: Failed to load resource: net::ERR_FAILED"}
+{"level":20,"time":1781879644238,"pid":18932,"hostname":"localhost","msg":"[DEBUG] Initial load for Home Appliances - Title: Shop Home and Office Appliances Online - Jumia Kenya, URL: https://www.jumia.co.ke/home-office-appliances/"}
+{"level":20,"time":1781879646273,"pid":18932,"hostname":"localhost","msg":"Screenshot saved: ./debug-output/screenshot-jumia-1781879644236.png"}
+{"level":20,"time":1781879646604,"pid":18932,"hostname":"localhost","msg":"HTML saved: ./debug-output/page-jumia-1781879644236.html"}
+{"level":20,"time":1781879646681,"pid":18932,"hostname":"localhost","msg":"Browser console: [GPT] Slot.setCollapseEmptyDiv is deprecated, use Slot.setConfig({collapseDiv: ...}) instead.\nhttps://goo.gle/gpt-message#171"}
+{"level":20,"time":1781879646682,"pid":18932,"hostname":"localhost","msg":"Browser console: [GPT] PubAdsService.enableSingleRequest is deprecated, use googletag.setConfig({singleRequest: ...}) instead.\nhttps://goo.gle/gpt-message#170"}
+{"level":20,"time":1781879646951,"pid":18932,"hostname":"localhost","msg":"Page text preview: Sell on Jumia Search Account Help Cart HomeHome & OfficeAppliances Jumia Anniversary | Top Appliances Deals AILYONS GS017 Gas Cooker Double Burner Stainless Steel Table Top (1YR WRTY) KSh 1,799 25% Rashnik RN-999 2 In 1 Blender & Grinder –1.5L – 350W - Black(6 Months WRTY) KSh 1,440 16% Ramtons RM/458 - Digital Glass Microwave (1YR WRTY) KSh 7,700 37% VON VART-19DHS Double Door Fridge 136L - Silver (1YR WRTY) KSh 24,299 45% Hisense RC-56WS4SA Side By Side Fridge 441L - Silver KSh 70,499 40% Ramt..."}
+{"level":20,"time":1781879646993,"pid":18932,"hostname":"localhost","msg":"Product-like elements found: 196"}
+{"level":20,"time":1781879647014,"pid":18932,"hostname":"localhost","msg":"Product container elements: 0"}
+{"level":20,"time":1781879647956,"pid":18932,"hostname":"localhost","msg":"Browser console: Failed to load resource: the server responded with a status of 403 ()"}
+{"level":20,"time":1781879647956,"pid":18932,"hostname":"localhost","msg":"Browser console: Failed to load resource: the server responded with a status of 403 ()"}
+{"level":20,"time":1781879647956,"pid":18932,"hostname":"localhost","msg":"Browser console: Failed to load resource: the server responded with a status of 403 ()"}
+{"level":20,"time":1781879647969,"pid":18932,"hostname":"localhost","msg":"Found products with selector: article.prd, .product-card"}
+{"level":20,"time":1781879648200,"pid":18932,"hostname":"localhost","msg":"Browser console: Failed to load resource: the server responded with a status of 403 ()"}
+{"level":20,"time":1781879648292,"pid":18932,"hostname":"localhost","msg":"Browser console: An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing."}
+{"level":20,"time":1781879648730,"pid":18932,"hostname":"localhost","msg":"Browser console: An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing."}
+{"level":20,"time":1781879649279,"pid":18932,"hostname":"localhost","msg":"Browser console: Failed to load resource: the server responded with a status of 403 ()"}
+{"level":20,"time":1781879649471,"pid":18932,"hostname":"localhost","msg":"Browser console: Failed to load resource: the server responded with a status of 403 ()"}
+{"level":20,"time":1781879649868,"pid":18932,"hostname":"localhost","msg":"Browser console: Failed to load resource: net::ERR_FAILED"}
+{"level":20,"time":1781879649875,"pid":18932,"hostname":"localhost","msg":"Browser console: Failed to load resource: the server responded with a status of 403 ()"}
+{"level":20,"time":1781879649875,"pid":18932,"hostname":"localhost","msg":"Browser console: Failed to load resource: the server responded with a status of 403 ()"}
+{"level":20,"time":1781879650046,"pid":18932,"hostname":"localhost","msg":"Browser console: Failed to load resource: the server responded with a status of 403 ()"}
+{"level":30,"time":1781879728098,"pid":18932,"hostname":"localhost","msg":"Scraped page 1 of Jumia Kenya - Home Appliances, found 196 products"}
+{"level":30,"time":1781879728152,"pid":18932,"hostname":"localhost","msg":"Successfully scraped 196 products from Jumia Kenya - Home Appliances"}
+{"level":30,"time":1781879728153,"pid":18932,"hostname":"localhost","msg":"[Jumia Kenya - Electronics] Found 152 unique products"}
+{"level":30,"time":1781879728158,"pid":18932,"hostname":"localhost","msg":"Exported 152 products to JSON: C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\output\\json\\jumia_kenya-electronics-2026-06-19T14-35-28-153Z.json"}
+{"level":30,"time":1781879728164,"pid":18932,"hostname":"localhost","msg":"Exported 152 products to CSV: C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\output\\csv\\jumia_kenya-electronics-2026-06-19T14-35-28-158Z.csv"}
+{"level":30,"time":1781879728164,"pid":18932,"hostname":"localhost","msg":"[Jumia Kenya - Electronics] Attempting Google Sheets upload..."}
+{"level":30,"time":1781879728165,"pid":18932,"hostname":"localhost","msg":"[Google Sheets] Jumia Kenya - Electronics - Attempting to append 152 products"}
+{"level":20,"time":1781879728165,"pid":18932,"hostname":"localhost","msg":"[Google Sheets] Already initialized"}
+{"level":20,"time":1781879728165,"pid":18932,"hostname":"localhost","msg":"[Google Sheets] Jumia Kenya - Electronics - Looking for sheet: \"Jumia Kenya - Electronics\""}
+{"level":30,"time":1781879728166,"pid":18932,"hostname":"localhost","msg":"[Google Sheets] Jumia Kenya - Electronics - Creating new sheet: \"Jumia Kenya - Electronics\""}
+{"level":30,"time":1781879729908,"pid":18932,"hostname":"localhost","msg":"[Google Sheets] Jumia Kenya - Electronics - Created new sheet successfully"}
+{"level":30,"time":1781879730285,"pid":18932,"hostname":"localhost","msg":"[Google Sheets] Jumia Kenya - Electronics - 152 total, 152 new products to add"}
+{"level":30,"time":1781879731020,"pid":18932,"hostname":"localhost","msg":"[Google Sheets] Jumia Kenya - Electronics - Successfully added 152 new products to Google Sheets"}
+{"level":30,"time":1781879731020,"pid":18932,"hostname":"localhost","msg":"[Jumia Kenya - Electronics] Added 152 products to Google Sheets"}
+{"level":30,"time":1781879731020,"pid":18932,"hostname":"localhost","msg":"[Jumia Kenya - Fashion] Found 260 unique products"}
+{"level":30,"time":1781879731026,"pid":18932,"hostname":"localhost","msg":"Exported 260 products to JSON: C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\output\\json\\jumia_kenya-fashion-2026-06-19T14-35-31-020Z.json"}
+{"level":30,"time":1781879731031,"pid":18932,"hostname":"localhost","msg":"Exported 260 products to CSV: C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\output\\csv\\jumia_kenya-fashion-2026-06-19T14-35-31-026Z.csv"}
+{"level":30,"time":1781879731031,"pid":18932,"hostname":"localhost","msg":"[Jumia Kenya - Fashion] Attempting Google Sheets upload..."}
+{"level":30,"time":1781879731031,"pid":18932,"hostname":"localhost","msg":"[Google Sheets] Jumia Kenya - Fashion - Attempting to append 260 products"}
+{"level":20,"time":1781879731031,"pid":18932,"hostname":"localhost","msg":"[Google Sheets] Already initialized"}
+{"level":20,"time":1781879731031,"pid":18932,"hostname":"localhost","msg":"[Google Sheets] Jumia Kenya - Fashion - Looking for sheet: \"Jumia Kenya - Fashion\""}
+{"level":30,"time":1781879731031,"pid":18932,"hostname":"localhost","msg":"[Google Sheets] Jumia Kenya - Fashion - Creating new sheet: \"Jumia Kenya - Fashion\""}
+{"level":30,"time":1781879732776,"pid":18932,"hostname":"localhost","msg":"[Google Sheets] Jumia Kenya - Fashion - Created new sheet successfully"}
+{"level":30,"time":1781879733133,"pid":18932,"hostname":"localhost","msg":"[Google Sheets] Jumia Kenya - Fashion - 260 total, 260 new products to add"}
+{"level":30,"time":1781879733970,"pid":18932,"hostname":"localhost","msg":"[Google Sheets] Jumia Kenya - Fashion - Successfully added 260 new products to Google Sheets"}
+{"level":30,"time":1781879733970,"pid":18932,"hostname":"localhost","msg":"[Jumia Kenya - Fashion] Added 260 products to Google Sheets"}
+{"level":30,"time":1781879733970,"pid":18932,"hostname":"localhost","msg":"[Jumia Kenya - Home Appliances] Found 168 unique products"}
+{"level":30,"time":1781879733974,"pid":18932,"hostname":"localhost","msg":"Exported 168 products to JSON: C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\output\\json\\jumia_kenya-home_appliances-2026-06-19T14-35-33-970Z.json"}
+{"level":30,"time":1781879733977,"pid":18932,"hostname":"localhost","msg":"Exported 168 products to CSV: C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\output\\csv\\jumia_kenya-home_appliances-2026-06-19T14-35-33-974Z.csv"}
+{"level":30,"time":1781879733977,"pid":18932,"hostname":"localhost","msg":"[Jumia Kenya - Home Appliances] Attempting Google Sheets upload..."}
+{"level":30,"time":1781879733977,"pid":18932,"hostname":"localhost","msg":"[Google Sheets] Jumia Kenya - Home Appliances - Attempting to append 168 products"}
+{"level":20,"time":1781879733977,"pid":18932,"hostname":"localhost","msg":"[Google Sheets] Already initialized"}
+{"level":20,"time":1781879733977,"pid":18932,"hostname":"localhost","msg":"[Google Sheets] Jumia Kenya - Home Appliances - Looking for sheet: \"Jumia Kenya - Home Appliances\""}
+{"level":30,"time":1781879733977,"pid":18932,"hostname":"localhost","msg":"[Google Sheets] Jumia Kenya - Home Appliances - Creating new sheet: \"Jumia Kenya - Home Appliances\""}
+{"level":30,"time":1781879734820,"pid":18932,"hostname":"localhost","msg":"[Google Sheets] Jumia Kenya - Home Appliances - Created new sheet successfully"}
+{"level":30,"time":1781879735260,"pid":18932,"hostname":"localhost","msg":"[Google Sheets] Jumia Kenya - Home Appliances - 168 total, 168 new products to add"}
+{"level":30,"time":1781879735902,"pid":18932,"hostname":"localhost","msg":"[Google Sheets] Jumia Kenya - Home Appliances - Successfully added 168 new products to Google Sheets"}
+{"level":30,"time":1781879735902,"pid":18932,"hostname":"localhost","msg":"[Jumia Kenya - Home Appliances] Added 168 products to Google Sheets"}
+{"level":30,"time":1781879735902,"pid":18932,"hostname":"localhost","msg":"Processing site: Kilimall Kenya"}
+{"level":30,"time":1781879735902,"pid":18932,"hostname":"localhost","msg":"Scraping Kilimall Kenya - Phones (Attempt 1/3)"}
+{"level":30,"time":1781879735902,"pid":18932,"hostname":"localhost","msg":"Navigating to Kilimall Kenya - https://www.kilimall.co.ke/category/phones"}
+{"level":20,"time":1781879736749,"pid":18932,"hostname":"localhost","msg":"Browser console: Failed to load resource: the server responded with a status of 500 ()"}
+{"level":20,"time":1781879736760,"pid":18932,"hostname":"localhost","msg":"Browser console: Error parsing a meta element's content: ';' is not a valid key-value pair separator. Please use ',' instead."}
+{"level":20,"time":1781879738733,"pid":18932,"hostname":"localhost","msg":"[DEBUG] Initial load for Phones - Title: Kilimall - Affordable Online Shopping in Kenya, URL: https://www.kilimall.co.ke/category/phones"}
+{"level":20,"time":1781879738964,"pid":18932,"hostname":"localhost","msg":"Screenshot saved: ./debug-output/screenshot-kilimall-1781879738730.png"}
+{"level":20,"time":1781879739014,"pid":18932,"hostname":"localhost","msg":"HTML saved: ./debug-output/page-kilimall-1781879738730.html"}
+{"level":20,"time":1781879739027,"pid":18932,"hostname":"localhost","msg":"Page text preview: Seller Center Download App Download our Cool FREE APP! Enjoy App-EXCLUSIVE Deals Help Center Cart My Account No search keyword You May Also Like SHOW MORE Shopping Guide How do I pay on Kilimall? Flash Sale How to apply aftersale/ Refund how long does my order arrive?(Redirection) How to shop on Kilimall Forgot Password? Customer Help Center Dispute resolution policy Privacy Policy Terms and Conditions Account Settings After Sale Policy Delivery and Shipping FAQ Center Business Want to be a..."}
+{"level":20,"time":1781879739031,"pid":18932,"hostname":"localhost","msg":"Product-like elements found: 0"}
+{"level":20,"time":1781879739529,"pid":18932,"hostname":"localhost","msg":"Browser console: connect_error:  Error: unauthorized!\n    at Tl.onpacket (https://img.kilimall.com/c/h5/_nuxt/2026060303/CKIiA9wl.js:3:19342)\n    at t.emit (https://img.kilimall.com/c/h5/_nuxt/2026060303/CKIiA9wl.js:2:58920)\n    at Ll.emitReserved (https://img.kilimall.com/c/h5/_nuxt/2026060303/CKIiA9wl.js:3:16511)\n    at Ll.ondecoded (https://img.kilimall.com/c/h5/_nuxt/2026060303/CKIiA9wl.js:3:24842)\n    at t.emit (https://img.kilimall.com/c/h5/_nuxt/2026060303/CKIiA9wl.js:2:58920)\n    at c.add (https://img.kilimall.com/c/h5/_nuxt/2026060303/CKIiA9wl.js:3:14223)\n    at Ll.ondata (https://img.kilimall.com/c/h5/_nuxt/2026060303/CKIiA9wl.js:3:24817)\n    at t.emit (https://img.kilimall.com/c/h5/_nuxt/2026060303/CKIiA9wl.js:2:58920)\n    at Re.onPacket (https://img.kilimall.com/c/h5/_nuxt/2026060303/CKIiA9wl.js:3:8003)\n    at t.emit (https://img.kilimall.com/c/h5/_nuxt/2026060303/CKIiA9wl.js:2:58920)"}
+{"level":20,"time":1781879739531,"pid":18932,"hostname":"localhost","msg":"Browser console: 🚀 ~ socket.io.on ~ e: io server disconnect disconnect"}
+{"level":20,"time":1781879739548,"pid":18932,"hostname":"localhost","msg":"Browser console: Socket reconnect error: Not accessToken!"}
+{"level":20,"time":1781879739661,"pid":18932,"hostname":"localhost","msg":"Browser console: Registered events at scope:  ServiceWorkerRegistration"}
+{"level":20,"time":1781879739727,"pid":18932,"hostname":"localhost","msg":"Browser console: Route: /category/phones -> /category/phones"}
+{"level":20,"time":1781879739790,"pid":18932,"hostname":"localhost","msg":"Browser console: Hydration completed but contains mismatches."}
+{"level":20,"time":1781879740269,"pid":18932,"hostname":"localhost","msg":"Browser console: An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing."}
+{"level":20,"time":1781879740504,"pid":18932,"hostname":"localhost","msg":"Found products with selector: .product-item, .goods-item"}
+{"level":20,"time":1781879741029,"pid":18932,"hostname":"localhost","msg":"Browser console: An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing."}
+{"level":20,"time":1781879741037,"pid":18932,"hostname":"localhost","msg":"Browser console: Loading the script 'https://www.gstatic.com/_/mss/boq-identity/_/js/k=boq-identity.IdpIFrameHttp.en_US.ZhD9mVJ_MG8.2018.O/am=BCAADQ/d=1/rs=AOaEmlF5DyBjGxgJ_qKnGPzPXZKFDj6rBg/m=base' violates the following Content Security Policy directive: \"script-src 'unsafe-inline' 'unsafe-eval' blob: data:\". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken."}
+{"level":20,"time":1781879741183,"pid":18932,"hostname":"localhost","msg":"Browser console: Failed to load resource: the server responded with a status of 400 ()"}
+{"level":20,"time":1781879741278,"pid":18932,"hostname":"localhost","msg":"Browser console: Your client application uses libraries for user authentication or authorization that are deprecated. See the [Migration Guide](https://developers.google.com/identity/gsi/web/guides/gis-migration) for more information."}
+{"level":30,"time":1781879768776,"pid":18932,"hostname":"localhost","msg":"Scraped page 1 of Kilimall Kenya - Phones, found 24 products"}
+{"level":30,"time":1781879768803,"pid":18932,"hostname":"localhost","msg":"Successfully scraped 24 products from Kilimall Kenya - Phones"}
+{"level":30,"time":1781879768803,"pid":18932,"hostname":"localhost","msg":"Scraping Kilimall Kenya - Computers (Attempt 1/3)"}
+{"level":30,"time":1781879768803,"pid":18932,"hostname":"localhost","msg":"Navigating to Kilimall Kenya - https://www.kilimall.co.ke/category/computers"}
+{"level":20,"time":1781879769268,"pid":18932,"hostname":"localhost","msg":"Browser console: Failed to load resource: the server responded with a status of 500 ()"}
+{"level":20,"time":1781879769280,"pid":18932,"hostname":"localhost","msg":"Browser console: Error parsing a meta element's content: ';' is not a valid key-value pair separator. Please use ',' instead."}
+{"level":20,"time":1781879770304,"pid":18932,"hostname":"localhost","msg":"[DEBUG] Initial load for Computers - Title: Kilimall - Affordable Online Shopping in Kenya, URL: https://www.kilimall.co.ke/category/computers"}
+{"level":20,"time":1781879770525,"pid":18932,"hostname":"localhost","msg":"Screenshot saved: ./debug-output/screenshot-kilimall-1781879770302.png"}
+{"level":20,"time":1781879770545,"pid":18932,"hostname":"localhost","msg":"HTML saved: ./debug-output/page-kilimall-1781879770302.html"}
+{"level":20,"time":1781879770565,"pid":18932,"hostname":"localhost","msg":"Page text preview: Seller Center Download App Download our Cool FREE APP! Enjoy App-EXCLUSIVE Deals Help Center Cart My Account No search keyword You May Also Like SHOW MORE Shopping Guide How do I pay on Kilimall? Flash Sale How to apply aftersale/ Refund how long does my order arrive?(Redirection) How to shop on Kilimall Forgot Password? Customer Help Center Dispute resolution policy Privacy Policy Terms and Conditions Account Settings After Sale Policy Delivery and Shipping FAQ Center Business Want to be a..."}
+{"level":20,"time":1781879770588,"pid":18932,"hostname":"localhost","msg":"Product-like elements found: 0"}
+{"level":20,"time":1781879771310,"pid":18932,"hostname":"localhost","msg":"Browser console: -- connectStatus success --"}
+{"level":20,"time":1781879771489,"pid":18932,"hostname":"localhost","msg":"Browser console: Route: /category/computers -> /category/computers"}
+{"level":20,"time":1781879771515,"pid":18932,"hostname":"localhost","msg":"Browser console: Hydration completed but contains mismatches."}
+{"level":20,"time":1781879771699,"pid":18932,"hostname":"localhost","msg":"Browser console: Registered events at scope:  ServiceWorkerRegistration"}
+{"level":20,"time":1781879771907,"pid":18932,"hostname":"localhost","msg":"Browser console: An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing."}
+{"level":20,"time":1781879772011,"pid":18932,"hostname":"localhost","msg":"Found products with selector: .product-item, .goods-item"}
+{"level":20,"time":1781879772084,"pid":18932,"hostname":"localhost","msg":"Browser console: An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing."}
+{"level":20,"time":1781879772090,"pid":18932,"hostname":"localhost","msg":"Browser console: Loading the script 'https://www.gstatic.com/_/mss/boq-identity/_/js/k=boq-identity.IdpIFrameHttp.en_US.ZhD9mVJ_MG8.2018.O/am=BCAADQ/d=1/rs=AOaEmlF5DyBjGxgJ_qKnGPzPXZKFDj6rBg/m=base' violates the following Content Security Policy directive: \"script-src 'unsafe-inline' 'unsafe-eval' blob: data:\". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken."}
+{"level":20,"time":1781879772133,"pid":18932,"hostname":"localhost","msg":"Browser console: Your client application uses libraries for user authentication or authorization that are deprecated. See the [Migration Guide](https://developers.google.com/identity/gsi/web/guides/gis-migration) for more information."}
+{"level":20,"time":1781879772235,"pid":18932,"hostname":"localhost","msg":"Browser console: Failed to load resource: the server responded with a status of 400 ()"}
+{"level":30,"time":1781879800076,"pid":18932,"hostname":"localhost","msg":"Scraped page 1 of Kilimall Kenya - Computers, found 24 products"}
+{"level":30,"time":1781879800102,"pid":18932,"hostname":"localhost","msg":"Successfully scraped 24 products from Kilimall Kenya - Computers"}
+{"level":30,"time":1781879800102,"pid":18932,"hostname":"localhost","msg":"[Kilimall Kenya - Phones] Found 24 unique products"}
+{"level":30,"time":1781879800105,"pid":18932,"hostname":"localhost","msg":"Exported 24 products to JSON: C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\output\\json\\kilimall_kenya-phones-2026-06-19T14-36-40-102Z.json"}
+{"level":30,"time":1781879800107,"pid":18932,"hostname":"localhost","msg":"Exported 24 products to CSV: C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\output\\csv\\kilimall_kenya-phones-2026-06-19T14-36-40-105Z.csv"}
+{"level":30,"time":1781879800107,"pid":18932,"hostname":"localhost","msg":"[Kilimall Kenya - Phones] Attempting Google Sheets upload..."}
+{"level":30,"time":1781879800107,"pid":18932,"hostname":"localhost","msg":"[Google Sheets] Kilimall Kenya - Phones - Attempting to append 24 products"}
+{"level":20,"time":1781879800107,"pid":18932,"hostname":"localhost","msg":"[Google Sheets] Already initialized"}
+{"level":20,"time":1781879800107,"pid":18932,"hostname":"localhost","msg":"[Google Sheets] Kilimall Kenya - Phones - Looking for sheet: \"Kilimall Kenya - Phones\""}
+{"level":30,"time":1781879800107,"pid":18932,"hostname":"localhost","msg":"[Google Sheets] Kilimall Kenya - Phones - Creating new sheet: \"Kilimall Kenya - Phones\""}
+{"level":30,"time":1781879801382,"pid":18932,"hostname":"localhost","msg":"[Google Sheets] Kilimall Kenya - Phones - Created new sheet successfully"}
+{"level":30,"time":1781879801792,"pid":18932,"hostname":"localhost","msg":"[Google Sheets] Kilimall Kenya - Phones - 24 total, 24 new products to add"}
+{"level":30,"time":1781879802213,"pid":18932,"hostname":"localhost","msg":"[Google Sheets] Kilimall Kenya - Phones - Successfully added 24 new products to Google Sheets"}
+{"level":30,"time":1781879802213,"pid":18932,"hostname":"localhost","msg":"[Kilimall Kenya - Phones] Added 24 products to Google Sheets"}
+{"level":30,"time":1781879802213,"pid":18932,"hostname":"localhost","msg":"[Kilimall Kenya - Computers] Found 24 unique products"}
+{"level":30,"time":1781879802215,"pid":18932,"hostname":"localhost","msg":"Exported 24 products to JSON: C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\output\\json\\kilimall_kenya-computers-2026-06-19T14-36-42-213Z.json"}
+{"level":30,"time":1781879802217,"pid":18932,"hostname":"localhost","msg":"Exported 24 products to CSV: C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\output\\csv\\kilimall_kenya-computers-2026-06-19T14-36-42-215Z.csv"}
+{"level":30,"time":1781879802217,"pid":18932,"hostname":"localhost","msg":"[Kilimall Kenya - Computers] Attempting Google Sheets upload..."}
+{"level":30,"time":1781879802217,"pid":18932,"hostname":"localhost","msg":"[Google Sheets] Kilimall Kenya - Computers - Attempting to append 24 products"}
+{"level":20,"time":1781879802217,"pid":18932,"hostname":"localhost","msg":"[Google Sheets] Already initialized"}
+{"level":20,"time":1781879802217,"pid":18932,"hostname":"localhost","msg":"[Google Sheets] Kilimall Kenya - Computers - Looking for sheet: \"Kilimall Kenya - Computers\""}
+{"level":30,"time":1781879802217,"pid":18932,"hostname":"localhost","msg":"[Google Sheets] Kilimall Kenya - Computers - Creating new sheet: \"Kilimall Kenya - Computers\""}
+{"level":30,"time":1781879803121,"pid":18932,"hostname":"localhost","msg":"[Google Sheets] Kilimall Kenya - Computers - Created new sheet successfully"}
+{"level":30,"time":1781879803529,"pid":18932,"hostname":"localhost","msg":"[Google Sheets] Kilimall Kenya - Computers - 24 total, 24 new products to add"}
+{"level":30,"time":1781879803949,"pid":18932,"hostname":"localhost","msg":"[Google Sheets] Kilimall Kenya - Computers - Successfully added 24 new products to Google Sheets"}
+{"level":30,"time":1781879803949,"pid":18932,"hostname":"localhost","msg":"[Kilimall Kenya - Computers] Added 24 products to Google Sheets"}
+{"level":30,"time":1781879804101,"pid":18932,"hostname":"localhost","msg":"Closed scraper for jumia"}
+{"level":30,"time":1781879804231,"pid":18932,"hostname":"localhost","msg":"Closed scraper for kilimall"}
+{"level":30,"time":1781879804231,"pid":18932,"hostname":"localhost","msg":"Generating reports for 628 products..."}
+{"level":30,"time":1781879804235,"pid":18932,"hostname":"localhost","msg":"Daily report saved: C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\output\\reports\\report-2026-06-19.json"}
+{"level":30,"time":1781879804242,"pid":18932,"hostname":"localhost","msg":"Combined report saved: C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\output\\json\\combined-report-2026-06-19T14-36-44-235Z.json"}
+{"level":30,"time":1781879804242,"pid":18932,"hostname":"localhost","msg":"Updating Google Sheets summary..."}
+{"level":30,"time":1781879804243,"pid":18932,"hostname":"localhost","msg":"[Google Sheets] Updating summary sheet"}
+{"level":20,"time":1781879804243,"pid":18932,"hostname":"localhost","msg":"[Google Sheets] Already initialized"}
+{"level":30,"time":1781879804243,"pid":18932,"hostname":"localhost","msg":"[Google Sheets] Creating new Summary sheet"}
+{"level":30,"time":1781879806311,"pid":18932,"hostname":"localhost","msg":"[Google Sheets] Summary sheet updated successfully"}
+{"level":30,"time":1781879806311,"pid":18932,"hostname":"localhost","msg":"Summary sheet updated successfully"}
+{"level":30,"time":1781879806311,"pid":18932,"hostname":"localhost","msg":"Report Summary:"}
+{"level":30,"time":1781879806311,"pid":18932,"hostname":"localhost","msg":"  Total Products: 628"}
+{"level":30,"time":1781879806311,"pid":18932,"hostname":"localhost","msg":"  In Stock: 628"}
+{"level":30,"time":1781879806311,"pid":18932,"hostname":"localhost","msg":"  Out of Stock: 0"}
+{"level":30,"time":1781879806311,"pid":18932,"hostname":"localhost","msg":"  Average Price: $2275142.75"}
+{"level":30,"time":1781879806311,"pid":18932,"hostname":"localhost","msg":"  Jumia Kenya: 580 products, Avg Price: $2463374.93"}
+{"level":30,"time":1781879806311,"pid":18932,"hostname":"localhost","msg":"    Electronics: 152 products, In Stock: 152"}
+{"level":30,"time":1781879806311,"pid":18932,"hostname":"localhost","msg":"    Fashion: 260 products, In Stock: 260"}
+{"level":30,"time":1781879806311,"pid":18932,"hostname":"localhost","msg":"    Home Appliances: 168 products, In Stock: 168"}
+{"level":30,"time":1781879806311,"pid":18932,"hostname":"localhost","msg":"  Kilimall Kenya: 48 products, Avg Price: $670.67"}
+{"level":30,"time":1781879806311,"pid":18932,"hostname":"localhost","msg":"    Phones: 24 products, In Stock: 24"}
+{"level":30,"time":1781879806311,"pid":18932,"hostname":"localhost","msg":"    Computers: 24 products, In Stock: 24"}
+{"level":30,"time":1781879806311,"pid":18932,"hostname":"localhost","msg":"Scraping completed in 555.93 seconds"}
+{"level":30,"time":1781907277882,"pid":12248,"hostname":"localhost","msg":"Starting Multi-Sites Scraper"}
+{"level":30,"time":1781907277884,"pid":12248,"hostname":"localhost","msg":"Configuration validated"}
+{"level":30,"time":1781907277884,"pid":12248,"hostname":"localhost","msg":"Google Sheets Enabled: true"}
+{"level":30,"time":1781907277884,"pid":12248,"hostname":"localhost","msg":"Google Sheets ID: 1zuzHqlAn7RNKnCleOJxYZjXwALpFhfPTkpkPZUsyJdU"}
+{"level":30,"time":1781907277884,"pid":12248,"hostname":"localhost","msg":"Google Sheets Client Email: heets-api-service@scraper-sheet-499821.iam.gserviceaccount.com"}
+{"level":30,"time":1781907277884,"pid":12248,"hostname":"localhost","msg":"Google Sheets Private Key present: true"}
+{"level":30,"time":1781907277886,"pid":12248,"hostname":"localhost","msg":"[Google Sheets] Service created. Enabled: true"}
+{"level":30,"time":1781907277886,"pid":12248,"hostname":"localhost","msg":"[Google Sheets] Loading credentials from: C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\service-account.json"}
+{"level":30,"time":1781907277887,"pid":12248,"hostname":"localhost","msg":"[Google Sheets] Successfully loaded credentials from service-account.json"}
+{"level":30,"time":1781907277889,"pid":12248,"hostname":"localhost","msg":"[Google Sheets] Service instance created successfully"}
+{"level":30,"time":1781907277890,"pid":12248,"hostname":"localhost","msg":"Testing Google Sheets connection..."}
+{"level":30,"time":1781907277890,"pid":12248,"hostname":"localhost","msg":"[Google Sheets] Running connection test..."}
+{"level":30,"time":1781907277891,"pid":12248,"hostname":"localhost","msg":"[Google Sheets] Loading document info..."}
+{"level":30,"time":1781907280695,"pid":12248,"hostname":"localhost","msg":"[Google Sheets] Successfully connected to spreadsheet: \"Scraper Data\""}
+{"level":30,"time":1781907280696,"pid":12248,"hostname":"localhost","msg":"[Google Sheets] Found 6 sheets in document"}
+{"level":20,"time":1781907280697,"pid":12248,"hostname":"localhost","msg":"[Google Sheets] Existing sheets: \"Jumia Kenya - Electronics\", \"Jumia Kenya - Fashion\", \"Jumia Kenya - Home Appliances\", \"Kilimall Kenya - Phones\", \"Kilimall Kenya - Computers\", \"Summary\""}
+{"level":30,"time":1781907280697,"pid":12248,"hostname":"localhost","msg":"Google Sheets connection successful: Connected to \"Scraper Data\" with 6 sheets"}
+{"level":30,"time":1781907281578,"pid":12248,"hostname":"localhost","msg":"Initialized scraper for jumia"}
+{"level":30,"time":1781907281848,"pid":12248,"hostname":"localhost","msg":"Initialized scraper for kilimall"}
+{"level":30,"time":1781907281848,"pid":12248,"hostname":"localhost","msg":"Scrapers initialized"}
+{"level":30,"time":1781907281848,"pid":12248,"hostname":"localhost","msg":"Processing site: Jumia Kenya"}
+{"level":30,"time":1781907281849,"pid":12248,"hostname":"localhost","msg":"Scraping Jumia Kenya - Electronics (Attempt 1/3)"}
+{"level":30,"time":1781907281849,"pid":12248,"hostname":"localhost","msg":"Navigating to Jumia Kenya - https://www.jumia.co.ke/electronics/"}
+{"level":20,"time":1781907286941,"pid":12248,"hostname":"localhost","msg":"Browser console: Failed to load resource: net::ERR_FAILED"}
+{"level":20,"time":1781907286942,"pid":12248,"hostname":"localhost","msg":"Browser console: Failed to load resource: net::ERR_FAILED"}
+{"level":20,"time":1781907287258,"pid":12248,"hostname":"localhost","msg":"Browser console: Failed to load resource: net::ERR_FAILED"}
+{"level":20,"time":1781907292295,"pid":12248,"hostname":"localhost","msg":"Browser console: An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing."}
+{"level":20,"time":1781907407665,"pid":12248,"hostname":"localhost","msg":"[DEBUG] Initial load for Electronics - Title: Electronic Store - Buy TV’s, Home Theaters and Cameras Online | Jumia Kenya, URL: https://www.jumia.co.ke/electronics/"}
+{"level":20,"time":1781907409644,"pid":12248,"hostname":"localhost","msg":"Screenshot saved: ./debug-output/screenshot-jumia-1781907407662.png"}
+{"level":20,"time":1781907409783,"pid":12248,"hostname":"localhost","msg":"HTML saved: ./debug-output/page-jumia-1781907407662.html"}
+{"level":20,"time":1781907409793,"pid":12248,"hostname":"localhost","msg":"Page text preview: Sell on Jumia Search Account Help Cart This website uses cookies This website uses cookies. For further information on how we use cookies you can read our Privacy and Cookie notice Accept cookies HomeElectronics Ad 27% Skyworth SRS-120DT - 90L Single Door Fridge KSh 17,499 KSh 23,999 33% Skyworth 43G6500H, 43\" 4K UHD Google TV 2025 - Black (1YR WRTY) KSh 29,499 KSh 43,999 25% Skyworth SS888 2.2CH 300W Wireless Soundbar Built-in 2 Subwoofer with HDMI(ARC)(1YR WRTY) KSh 8,999 KSh 11,999 D..."}
+{"level":20,"time":1781907409802,"pid":12248,"hostname":"localhost","msg":"Product-like elements found: 172"}
+{"level":20,"time":1781907409810,"pid":12248,"hostname":"localhost","msg":"Product container elements: 0"}
+{"level":20,"time":1781907409828,"pid":12248,"hostname":"localhost","msg":"Found products with selector: article.prd, .product-card"}
+{"level":30,"time":1781907471927,"pid":12248,"hostname":"localhost","msg":"Scraped page 1 of Jumia Kenya - Electronics, found 172 products"}
+{"level":30,"time":1781907532023,"pid":12248,"hostname":"localhost","msg":"Successfully scraped 172 products from Jumia Kenya - Electronics"}
+{"level":30,"time":1781907532023,"pid":12248,"hostname":"localhost","msg":"Scraping Jumia Kenya - Fashion (Attempt 1/3)"}
+{"level":30,"time":1781907532023,"pid":12248,"hostname":"localhost","msg":"Navigating to Jumia Kenya - https://www.jumia.co.ke/category-fashion-by-jumia/"}
+{"level":20,"time":1781907535241,"pid":12248,"hostname":"localhost","msg":"Browser console: Failed to load resource: net::ERR_FAILED"}
+{"level":20,"time":1781907535241,"pid":12248,"hostname":"localhost","msg":"Browser console: Failed to load resource: net::ERR_FAILED"}
+{"level":20,"time":1781907535511,"pid":12248,"hostname":"localhost","msg":"Browser console: Failed to load resource: net::ERR_FAILED"}
+{"level":20,"time":1781907535970,"pid":12248,"hostname":"localhost","msg":"Clicked cookie button with selector: button:has-text(\"Accept\")"}
+{"level":20,"time":1781907537031,"pid":12248,"hostname":"localhost","msg":"[DEBUG] Initial load for Fashion - Title: Fashion - Shop Clothing & Accessories Online | Jumia Kenya, URL: https://www.jumia.co.ke/category-fashion-by-jumia/"}
+{"level":20,"time":1781907539453,"pid":12248,"hostname":"localhost","msg":"Screenshot saved: ./debug-output/screenshot-jumia-1781907537029.png"}
+{"level":20,"time":1781907539569,"pid":12248,"hostname":"localhost","msg":"HTML saved: ./debug-output/page-jumia-1781907537029.html"}
+{"level":20,"time":1781907539722,"pid":12248,"hostname":"localhost","msg":"Page text preview: Sell on Jumia Search Account Help Cart This website uses cookies This website uses cookies. For further information on how we use cookies you can read our Privacy and Cookie notice Accept cookies HomeFashion Ad 17% Quechua 2 Man Tent - Mh100 KSh 5,950 KSh 7,150 33% Nabaiji Swimming Goggles-Grey + swimming cap-pink + Swimming Towel Size XL-Print Bundle KSh 2,600 KSh 3,890 21% TARMAK Kids' Size 1 Mini Basketball K100 Rubber - Blue/ Orange KSh 990 KSh 1,250 Discover more Fashion Mens Fash..."}
+{"level":20,"time":1781907539801,"pid":12248,"hostname":"localhost","msg":"Product-like elements found: 270"}
+{"level":20,"time":1781907539811,"pid":12248,"hostname":"localhost","msg":"Product container elements: 0"}
+{"level":20,"time":1781907539830,"pid":12248,"hostname":"localhost","msg":"Found products with selector: article.prd, .product-card"}
+{"level":20,"time":1781907541707,"pid":12248,"hostname":"localhost","msg":"Browser console: An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing."}
+{"level":30,"time":1781907655390,"pid":12248,"hostname":"localhost","msg":"Scraped page 1 of Jumia Kenya - Fashion, found 270 products"}
+{"level":30,"time":1781907655455,"pid":12248,"hostname":"localhost","msg":"Successfully scraped 270 products from Jumia Kenya - Fashion"}
+{"level":30,"time":1781907655456,"pid":12248,"hostname":"localhost","msg":"Scraping Jumia Kenya - Home Appliances (Attempt 1/3)"}
+{"level":30,"time":1781907655456,"pid":12248,"hostname":"localhost","msg":"Navigating to Jumia Kenya - https://www.jumia.co.ke/home-office-appliances/"}
+{"level":20,"time":1781907657160,"pid":12248,"hostname":"localhost","msg":"Browser console: Failed to load resource: net::ERR_FAILED"}
+{"level":20,"time":1781907657160,"pid":12248,"hostname":"localhost","msg":"Browser console: Failed to load resource: net::ERR_FAILED"}
+{"level":20,"time":1781907657380,"pid":12248,"hostname":"localhost","msg":"Browser console: Failed to load resource: net::ERR_FAILED"}
+{"level":20,"time":1781907657873,"pid":12248,"hostname":"localhost","msg":"Clicked cookie button with selector: button:has-text(\"Accept\")"}
+{"level":20,"time":1781907658924,"pid":12248,"hostname":"localhost","msg":"[DEBUG] Initial load for Home Appliances - Title: Shop Home and Office Appliances Online - Jumia Kenya, URL: https://www.jumia.co.ke/home-office-appliances/"}
+{"level":20,"time":1781907660848,"pid":12248,"hostname":"localhost","msg":"Screenshot saved: ./debug-output/screenshot-jumia-1781907658922.png"}
+{"level":20,"time":1781907660971,"pid":12248,"hostname":"localhost","msg":"HTML saved: ./debug-output/page-jumia-1781907658922.html"}
+{"level":20,"time":1781907660985,"pid":12248,"hostname":"localhost","msg":"Page text preview: Sell on Jumia Search Account Help Cart HomeHome & OfficeAppliances Ad 35% Nunix 60*60, 3 Gas Jet Pool Burners + 1 Rapid Plate, Free Standing Cooker With Electric Oven KSh 23,499 KSh 35,999 35% Nunix Blender 3 In 1 with Grinder and Food Chopper KSh 2,599 KSh 3,999 11% Nunix Dispenser Hot and Cold Bottom Load Water Dispenser With Voice Control A3C. KSh 11,999 KSh 13,500 Discover more Jumia Anniversary | Top Appliances Deals AILYONS GS017 Gas Cooker Double Burner Stainless Steel Table Top (1Y..."}
+{"level":20,"time":1781907660998,"pid":12248,"hostname":"localhost","msg":"Product-like elements found: 194"}
+{"level":20,"time":1781907661009,"pid":12248,"hostname":"localhost","msg":"Product container elements: 0"}
+{"level":20,"time":1781907661028,"pid":12248,"hostname":"localhost","msg":"Found products with selector: article.prd, .product-card"}
+{"level":20,"time":1781907664699,"pid":12248,"hostname":"localhost","msg":"Browser console: An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing."}
+{"level":30,"time":1781907738261,"pid":12248,"hostname":"localhost","msg":"Scraped page 1 of Jumia Kenya - Home Appliances, found 194 products"}
+{"level":30,"time":1781907738311,"pid":12248,"hostname":"localhost","msg":"Successfully scraped 194 products from Jumia Kenya - Home Appliances"}
+{"level":30,"time":1781907738312,"pid":12248,"hostname":"localhost","msg":"[Jumia Kenya - Electronics] Found 151 unique products"}
+{"level":30,"time":1781907738336,"pid":12248,"hostname":"localhost","msg":"Exported 151 products to JSON: C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\output\\json\\jumia_kenya-electronics-2026-06-19T22-22-18-312Z.json"}
+{"level":30,"time":1781907738343,"pid":12248,"hostname":"localhost","msg":"Exported 151 products to CSV: C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\output\\csv\\jumia_kenya-electronics-2026-06-19T22-22-18-336Z.csv"}
+{"level":30,"time":1781907738343,"pid":12248,"hostname":"localhost","msg":"[Jumia Kenya - Electronics] Attempting Google Sheets upload..."}
+{"level":30,"time":1781907738343,"pid":12248,"hostname":"localhost","msg":"[Google Sheets] Jumia Kenya - Electronics - Attempting to append 151 products"}
+{"level":20,"time":1781907738343,"pid":12248,"hostname":"localhost","msg":"[Google Sheets] Already initialized"}
+{"level":20,"time":1781907738343,"pid":12248,"hostname":"localhost","msg":"[Google Sheets] Jumia Kenya - Electronics - Looking for sheet: \"Jumia Kenya - Electronics\""}
+{"level":20,"time":1781907738344,"pid":12248,"hostname":"localhost","msg":"[Google Sheets] Jumia Kenya - Electronics - Found existing sheet: \"Jumia Kenya - Electronics\""}
+{"level":30,"time":1781907739227,"pid":12248,"hostname":"localhost","msg":"[Google Sheets] Jumia Kenya - Electronics - 151 total, 15 new products to add"}
+{"level":30,"time":1781907739726,"pid":12248,"hostname":"localhost","msg":"[Google Sheets] Jumia Kenya - Electronics - Successfully added 15 new products to Google Sheets"}
+{"level":30,"time":1781907739726,"pid":12248,"hostname":"localhost","msg":"[Jumia Kenya - Electronics] Added 15 products to Google Sheets"}
+{"level":30,"time":1781907739726,"pid":12248,"hostname":"localhost","msg":"[Jumia Kenya - Fashion] Found 259 unique products"}
+{"level":30,"time":1781907739748,"pid":12248,"hostname":"localhost","msg":"Exported 259 products to JSON: C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\output\\json\\jumia_kenya-fashion-2026-06-19T22-22-19-726Z.json"}
+{"level":30,"time":1781907739752,"pid":12248,"hostname":"localhost","msg":"Exported 259 products to CSV: C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\output\\csv\\jumia_kenya-fashion-2026-06-19T22-22-19-748Z.csv"}
+{"level":30,"time":1781907739752,"pid":12248,"hostname":"localhost","msg":"[Jumia Kenya - Fashion] Attempting Google Sheets upload..."}
+{"level":30,"time":1781907739752,"pid":12248,"hostname":"localhost","msg":"[Google Sheets] Jumia Kenya - Fashion - Attempting to append 259 products"}
+{"level":20,"time":1781907739752,"pid":12248,"hostname":"localhost","msg":"[Google Sheets] Already initialized"}
+{"level":20,"time":1781907739752,"pid":12248,"hostname":"localhost","msg":"[Google Sheets] Jumia Kenya - Fashion - Looking for sheet: \"Jumia Kenya - Fashion\""}
+{"level":20,"time":1781907739752,"pid":12248,"hostname":"localhost","msg":"[Google Sheets] Jumia Kenya - Fashion - Found existing sheet: \"Jumia Kenya - Fashion\""}
+{"level":30,"time":1781907740243,"pid":12248,"hostname":"localhost","msg":"[Google Sheets] Jumia Kenya - Fashion - 259 total, 17 new products to add"}
+{"level":30,"time":1781907742066,"pid":12248,"hostname":"localhost","msg":"[Google Sheets] Jumia Kenya - Fashion - Successfully added 17 new products to Google Sheets"}
+{"level":30,"time":1781907742066,"pid":12248,"hostname":"localhost","msg":"[Jumia Kenya - Fashion] Added 17 products to Google Sheets"}
+{"level":30,"time":1781907742067,"pid":12248,"hostname":"localhost","msg":"[Jumia Kenya - Home Appliances] Found 166 unique products"}
+{"level":30,"time":1781907742071,"pid":12248,"hostname":"localhost","msg":"Exported 166 products to JSON: C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\output\\json\\jumia_kenya-home_appliances-2026-06-19T22-22-22-067Z.json"}
+{"level":30,"time":1781907742075,"pid":12248,"hostname":"localhost","msg":"Exported 166 products to CSV: C:\\Users\\CHIORI\\Desktop\\scripts\\multi-sites-scrapper\\output\\csv\\jumia_kenya-home_appliances-2026-06-19T22-22-22-071Z.csv"}
+{"level":30,"time":1781907742075,"pid":12248,"hostname":"localhost","msg":"[Jumia Kenya - Home Appliances] Attempting Google Sheets upload..."}
+{"level":30,"time":1781907742075,"pid":12248,"hostname":"localhost","msg":"[Google Sheets] Jumia Kenya - Home Appliances - Attempting to append 166 products"}
+{"level":20,"time":1781907742075,"pid":12248,"hostname":"localhost","msg":"[Google Sheets] Already initialized"}
+{"level":20,"time":1781907742075,"pid":12248,"hostname":"localhost","msg":"[Google Sheets] Jumia Kenya - Home Appliances - Looking for sheet: \"Jumia Kenya - Home Appliances\""}
+{"level":20,"time":1781907742075,"pid":12248,"hostname":"localhost","msg":"[Google Sheets] Jumia Kenya - Home Appliances - Found existing sheet: \"Jumia Kenya - Home Appliances\""}
+{"level":30,"time":1781907742866,"pid":12248,"hostname":"localhost","msg":"[Google Sheets] Jumia Kenya - Home Appliances - 166 total, 15 new products to add"}
+{"level":30,"time":1781907743701,"pid":12248,"hostname":"localhost","msg":"[Google Sheets] Jumia Kenya - Home Appliances - Successfully added 15 new products to Google Sheets"}
+{"level":30,"time":1781907743701,"pid":12248,"hostname":"localhost","msg":"[Jumia Kenya - Home Appliances] Added 15 products to Google Sheets"}
+{"level":30,"time":1781907743701,"pid":12248,"hostname":"localhost","msg":"Processing site: Kilimall Kenya"}
+{"level":30,"time":1781907743701,"pid":12248,"hostname":"localhost","msg":"Scraping Kilimall Kenya - Phones (Attempt 1/3)"}
+{"level":30,"time":1781907743701,"pid":12248,"hostname":"localhost","msg":"Navigating to Kilimall Kenya - https://www.kilimall.co.ke/category/Phones-Accessories?id=872&form=category&source=category|allCategory|Phones%20&%20Accessories"}
+{"level":20,"time":1781907746309,"pid":12248,"hostname":"localhost","msg":"Browser console: Error parsing a meta element's content: ';' is not a valid key-value pair separator. Please use ',' instead."}
+{"level":20,"time":1781907749474,"pid":12248,"hostname":"localhost","msg":"[DEBUG] Initial load for Phones - Title: Best Phones-Accessories Deals in Kenya at Kilimall, URL: https://www.kilimall.co.ke/category/Phones-Accessories?id=872&form=category&source=category|allCategory|Phones%20&%20Accessories"}
+{"level":20,"time":1781907750081,"pid":12248,"hostname":"localhost","msg":"Screenshot saved: ./debug-output/screenshot-kilimall-1781907749472.png"}
+{"level":20,"time":1781907750131,"pid":12248,"hostname":"localhost","msg":"HTML saved: ./debug-output/page-kilimall-1781907749472.html"}
+{"level":20,"time":1781907750154,"pid":12248,"hostname":"localhost","msg":"Page text preview: Seller Center Download App Download our Cool FREE APP! Enjoy App-EXCLUSIVE Deals Help Center Kenya Kenya Uganda Cart My Account Home Phones & Accessories Search filter Price Category Smart Phones Featured Phones Refurbished Phones Wired Earphones View More Shipped From Fulfilled By Kilimall Oversea Shipment Local Dispatch Brand Generic Samsung Oraimo Apple View More Color black blue pink white View More Screen Material amoled lcd oled led View More Screen Size 6.7 inch under 3 inch 6.6 in..."}
+{"level":20,"time":1781907750159,"pid":12248,"hostname":"localhost","msg":"Product-like elements found: 0"}
+{"level":20,"time":1781907750172,"pid":12248,"hostname":"localhost","msg":"Found products with selector: .product-item, .goods-item"}
+{"level":20,"time":1781907751657,"pid":12248,"hostname":"localhost","msg":"Browser console: -- connectStatus success --"}
+{"level":20,"time":1781907751849,"pid":12248,"hostname":"localhost","msg":"Browser console: Route: /category/Phones-Accessories -> /category/Phones-Accessories"}
+{"level":20,"time":1781907753185,"pid":12248,"hostname":"localhost","msg":"Browser console: Hydration completed but contains mismatches."}
+{"level":20,"time":1781907753329,"pid":12248,"hostname":"localhost","msg":"Browser console: An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing."}
+{"level":20,"time":1781907754017,"pid":12248,"hostname":"localhost","msg":"Browser console: Failed to load resource: net::ERR_FAILED"}
+{"level":20,"time":1781907754154,"pid":12248,"hostname":"localhost","msg":"Browser console: An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing."}
+{"level":20,"time":1781907754161,"pid":12248,"hostname":"localhost","msg":"Browser console: Loading the script 'https://www.gstatic.com/_/mss/boq-identity/_/js/k=boq-identity.IdpIFrameHttp.en_US.ZhD9mVJ_MG8.2018.O/am=BCAADQ/d=1/rs=AOaEmlF5DyBjGxgJ_qKnGPzPXZKFDj6rBg/m=base' violates the following Content Security Policy directive: \"script-src 'unsafe-inline' 'unsafe-eval' blob: data:\". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken."}
+{"level":20,"time":1781907754341,"pid":12248,"hostname":"localhost","msg":"Browser console: Failed to load resource: the server responded with a status of 400 ()"}
+{"level":20,"time":1781907755073,"pid":12248,"hostname":"localhost","msg":"Browser console: Your client application uses libraries for user authentication or authorization that are deprecated. See the [Migration Guide](https://developers.google.com/identity/gsi/web/guides/gis-migration) for more information."}
+{"level":20,"time":1781907755797,"pid":12248,"hostname":"localhost","msg":"Browser console: Failed to load resource: the server responded with a status of 400 ()"}
+{"level":20,"time":1781907755799,"pid":12248,"hostname":"localhost","msg":"Browser console: malformed JSON response: <html lang=\"en\" dir=ltr><meta charset=utf-8><meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\"><title>Error 400 (Bad Request)!!1</title><style nonce=\"XG39Y9ZiNMNcu0tGKkOMiA\">*{margin:0;padding:0}html,code{font:15px/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{color:#222;text-align:unset;margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px;}* > body{background:url(//www.google.com/images/errors/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 22px;overflow:hidden}pre{white-space:pre-wrap;}ins{color:#777;text-decoration:none}a img{border:0}@media screen and (max-width:772px){body{background:none;margin-top:0;max-width:none;padding-right:0}}#logo{background:url(//www.google.com/images/branding/googlelogo/1x/googlelogo_color_150x54dp.png) no-repeat;margin-left:-5px}@media only screen and (min-resolution:192dpi){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat 0% 0%/100% 100%;-moz-border-image:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) 0}}@media only screen and (-webkit-min-device-pixel-ratio:2){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat;-webkit-background-size:100% 100%}}#logo{display:inline-block;height:54px;width:150px}</style><main id=\"af-error-container\" role=\"main\"><a href=//www.google.com><span id=logo aria-label=Google role=img></span></a><p><b>400.</b> <ins>That’s an error.</ins><p>The server cannot process the request because it is malformed. It should not be retried. <ins>That’s all we know.</ins></main>"}
+{"level":50,"time":1781907755803,"pid":12248,"hostname":"localhost","error":"oa","stack":"Error: oa\n    at _.ik (https://accounts.google.com/gsi/client:177:95)\n    at https://accounts.google.com/gsi/client:377:98\n    at Fk.<anonymous> (https://accounts.google.com/gsi/client:278:435)\n    at cg (https://accounts.google.com/gsi/client:133:197)\n    at _.l.dispatchEvent (https://accounts.google.com/gsi/client:131:342)\n    at zk (https://accounts.google.com/gsi/client:185:430)\n    at Dk (https://accounts.google.com/gsi/client:188:1)\n    at _.l.oe (https://accounts.google.com/gsi/client:193:96)\n    at _.l.gd (https://accounts.google.com/gsi/client:193:71)","msg":"Page error: oa"}
+{"level":20,"time":1781907756359,"pid":12248,"hostname":"localhost","msg":"Browser console: Registered events at scope:  ServiceWorkerRegistration"}
+{"level":30,"time":1781907782311,"pid":12248,"hostname":"localhost","msg":"Scraped page 1 of Kilimall Kenya - Phones, found 36 products"}
+{"level":20,"time":1781907782410,"pid":12248,"hostname":"localhost","msg":"Browser console: Route: /category/Phones-Accessories -> /category/Phones-Accessories"}
+{"level":20,"time":1781907782420,"pid":12248,"hostname":"localhost","msg":"Clicked next page with selector: button:has-text(\"Next\")"}
+{"level":20,"time":1781907782420,"pid":12248,"hostname":"localhost","msg":"Waiting 2172.434746144458ms before next page..."}
+{"level":20,"time":1781907816452,"pid":12248,"hostname":"localhost","msg":"Browser console: NotSupportedError: The element has no supported sources."}
+{"level":30,"time":1781907818242,"pid":12248,"hostname":"localhost","msg":"Scraped page 2 of Kilimall Kenya - Phones, found 36 products"}
+{"level":20,"time":1781907818324,"pid":12248,"hostname":"localhost","msg":"Browser console: Route: /category/Phones-Accessories -> /category/Phones-Accessories"}
+{"level":20,"time":1781907818340,"pid":12248,"hostname":"localhost","msg":"Clicked next page with selector: button:has-text(\"Next\")"}
+{"level":20,"time":1781907818340,"pid":12248,"hostname":"localhost","msg":"Waiting 3635.02727525541ms before next page..."}
+{"level":30,"time":1781907854093,"pid":12248,"hostname":"localhost","msg":"Scraped page 3 of Kilimall Kenya - Phones, found 36 products"}
+{"level":20,"time":1781907854156,"pid":12248,"hostname":"localhost","msg":"Browser console: Route: /category/Phones-Accessories -> /category/Phones-Accessories"}
+{"level":20,"time":1781907854165,"pid":12248,"hostname":"localhost","msg":"Clicked next page with selector: button:has-text(\"Next\")"}
+{"level":20,"time":1781907854165,"pid":12248,"hostname":"localhost","msg":"Waiting 3465.266254405488ms before next page..."}
+{"level":30,"time":1781907888874,"pid":12248,"hostname":"localhost","msg":"Scraped page 4 of Kilimall Kenya - Phones, found 36 products"}
+{"level":20,"time":1781907888932,"pid":12248,"hostname":"localhost","msg":"Browser console: Route: /category/Phones-Accessories -> /category/Phones-Accessories"}
+{"level":20,"time":1781907888943,"pid":12248,"hostname":"localhost","msg":"Clicked next page with selector: button:has-text(\"Next\")"}
+{"level":20,"time":1781907888943,"pid":12248,"hostname":"localhost","msg":"Waiting 2052.208582919894ms before next page..."}
+{"level":30,"time":1781907919214,"pid":12248,"hostname":"localhost","msg":"Received SIGINT. Shutting down gracefully..."}
